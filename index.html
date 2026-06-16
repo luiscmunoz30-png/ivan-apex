@@ -1,0 +1,3470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Iván Jimenez - Entrenamiento personalizado y coaching online en Ciudad de Panamá. Transforma tu cuerpo con el mejor entrenador personal."/>
+  <meta name="keywords" content="entrenador personal Panama, personal trainer Panama, coaching online, transformacion fisica, Ivan Jimenez"/>
+  <title>Iván Jimenez | Personal Trainer – Ciudad de Panamá</title>
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type"        content="website"/>
+  <meta property="og:title"       content="Iván Jimenez | Personal Trainer – Ciudad de Panamá"/>
+  <meta property="og:description" content="Entrenamiento personalizado y coaching online en Ciudad de Panamá. +10 años de experiencia, +200 clientes transformados."/>
+  <meta property="og:image"       content="images/ivan-about.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale"      content="es_PA"/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image"/>
+  <meta name="twitter:title"       content="Iván Jimenez | Personal Trainer – Ciudad de Panamá"/>
+  <meta name="twitter:description" content="Entrenamiento personalizado y coaching online en Ciudad de Panamá. +10 años de experiencia, +200 clientes transformados."/>
+  <meta name="twitter:image"       content="images/ivan-about.jpg"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,900;1,700&family=Barlow:wght@300;400;500;600&family=Oswald:wght@700&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* ━━━━━━━━━━━━━━━━ RESET & VARS ━━━━━━━━━━━━━━━━ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #0B0B0B;
+      --dark1:   #101014;
+      --dark2:   #14141A;
+      --dark3:   #1A1A22;
+      --border:  #232330;
+      --border-subtle: #1A1A24;
+      --mid:     #38384A;
+      --muted:   #666677;
+      --light:   #A0A0B8;
+      --white:   #FFFFFF;
+      --accent:  #4C70DD;
+      --accent2: #5E80E8;
+      --accent-glow: rgba(76,112,221,0.10);
+      --accent-glow-hover: rgba(76,112,221,0.20);
+      --red:     #e53935;
+      --font-head: 'Barlow Condensed', sans-serif;
+      --font-body: 'Barlow', sans-serif;
+      --font-big:  'Oswald', sans-serif;
+      --radius-sm: 50px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ━━━━━━━━━━━━━━━━ HIDDEN LANG ━━━━━━━━━━━━━━━━ */
+    [data-es], [data-en] { }
+    body.lang-en [data-es] { display: none !important; }
+    body.lang-es [data-en] { display: none !important; }
+
+    /* ━━━━━━━━━━━━━━━━ SCROLLBAR ━━━━━━━━━━━━━━━━ */
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: var(--black); }
+    ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+
+    /* ━━━━━━━━━━━━━━━━ NOISE OVERLAY ━━━━━━━━━━━━━━━━ */
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: 0.018;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    /* ━━━━━━━━━━━━━━━━ NAV ━━━━━━━━━━━━━━━━ */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 200;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 56px;
+      height: 76px;
+      background: rgba(11,11,11,0.95);
+      backdrop-filter: blur(24px) saturate(1.4);
+      -webkit-backdrop-filter: blur(24px) saturate(1.4);
+      transition:
+        top 0.4s var(--ease-out),
+        left 0.4s var(--ease-out),
+        right 0.4s var(--ease-out),
+        max-width 0.4s var(--ease-out),
+        width 0.4s var(--ease-out),
+        margin 0.4s var(--ease-out),
+        padding 0.4s var(--ease-out),
+        height 0.4s var(--ease-out),
+        border-color 0.4s var(--ease-out),
+        border-radius 0.4s var(--ease-out),
+        box-shadow 0.4s var(--ease-out),
+        transform 0.4s var(--ease-out);
+    }
+
+    /* Scrolled → floating pill */
+    #navbar.scrolled {
+      top: 16px;
+      left: 50%;
+      right: auto;
+      transform: translateX(-50%);
+      width: calc(100% - 64px);
+      max-width: 980px;
+      height: 56px;
+      padding: 0 28px;
+      background: rgba(11,11,11,0.92);
+      backdrop-filter: blur(24px) saturate(1.5);
+      -webkit-backdrop-filter: blur(24px) saturate(1.5);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.55), 0 0 0 1px rgba(76,112,221,0.08);
+    }
+
+    #navbar.scrolled .nav-right { gap: 20px; }
+    #navbar.scrolled .nav-links { gap: 18px; }
+
+    @media (max-width: 768px) {
+      #navbar.scrolled {
+        width: calc(100% - 32px);
+        padding: 0 20px;
+      }
+    }
+
+    .nav-logo {
+      font-family: var(--font-big);
+      font-size: 18px;
+      letter-spacing: 3px;
+      color: var(--white);
+      text-transform: uppercase;
+      transition: opacity 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-logo:hover { opacity: 0.8; }
+    .nav-logo span { color: var(--accent); }
+
+    @media (max-width: 768px) {
+      .nav-logo { font-size: 15px; letter-spacing: 2px; }
+    }
+
+    .nav-right {
+      display: flex; align-items: center; gap: 36px;
+    }
+
+    .nav-toggle-mobile {
+      display: flex; align-items: center;
+      background: rgba(34,34,34,0.6);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 3px;
+      gap: 1px;
+    }
+
+    .nav-links {
+      display: flex; gap: 32px; list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.25s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 0;
+      height: 1px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transition: transform 0.3s var(--ease-out);
+      transform-origin: left;
+    }
+
+    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    /* Lang toggle */
+    .lang-toggle {
+      display: flex; align-items: center;
+      background: rgba(34,34,34,0.6);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 3px;
+      gap: 1px;
+    }
+
+    .lang-btn {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      padding: 5px 13px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.25s var(--ease-out);
+      color: var(--muted);
+      border: none;
+      background: transparent;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    .nav-wa-btn {
+      --shimmer-color: rgba(76,112,221,0.9);
+      --spread: 90deg;
+      --speed: 3s;
+      --cut: 2px;
+      --bg: #0B0B0B;
+      display: flex; align-items: center; gap: 8px;
+      color: var(--white);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 11px 22px;
+      border: 1px solid rgba(76,112,221,0.4);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+      background: var(--bg);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.2s;
+    }
+    .nav-wa-btn .shimmer-track {
+      position: absolute; inset: 0;
+      container-type: size;
+      z-index: -2; overflow: visible; pointer-events: none;
+    }
+    .nav-wa-btn .shimmer-track::before {
+      content: ''; display: block;
+      position: absolute; inset: 0;
+      height: 100cqh; aspect-ratio: 1;
+      animation: shimmer-slide var(--speed) ease-in-out infinite alternate;
+      filter: blur(2px); overflow: visible;
+    }
+    .nav-wa-btn .shimmer-spin {
+      position: absolute; inset: -100%; width: auto;
+      animation: spin-around calc(var(--speed) * 2) infinite linear;
+      background: conic-gradient(from calc(270deg - (var(--spread) * 0.5)), transparent 0, var(--shimmer-color) var(--spread), transparent var(--spread));
+    }
+    .nav-wa-btn .shimmer-highlight {
+      position: absolute; inset: 0; border-radius: inherit;
+      box-shadow: inset 0 -8px 10px rgba(255,255,255,0.12);
+      transition: box-shadow 0.3s; z-index: 1; pointer-events: none;
+    }
+    .nav-wa-btn .shimmer-bg {
+      position: absolute; z-index: -1; background: var(--bg);
+      border-radius: calc(var(--radius-sm) - 1px); inset: var(--cut);
+    }
+    .nav-wa-btn > svg, .nav-wa-btn > span { position: relative; z-index: 2; }
+    .nav-wa-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(76,112,221,0.5);
+    }
+    .nav-wa-btn:hover .shimmer-highlight {
+      box-shadow: inset 0 -6px 10px rgba(255,255,255,0.22);
+    }
+
+    /* Hamburger → animated toggle icon */
+    .hamburger {
+      display: none;
+      align-items: center; justify-content: center;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .hamburger:hover { background: rgba(255,255,255,0.09); border-color: rgba(76,112,221,0.4); }
+
+    .hamburger svg {
+      width: 18px; height: 18px;
+      stroke: var(--white);
+      fill: none;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.3s var(--ease-out);
+    }
+    .hamburger.open svg { transform: rotate(-45deg); }
+
+    .hamburger .hb-top {
+      transition: stroke-dasharray 0.3s var(--ease-out), stroke-dashoffset 0.3s var(--ease-out);
+      stroke-dasharray: 12 63;
+    }
+    .hamburger.open .hb-top {
+      stroke-dasharray: 20 300;
+      stroke-dashoffset: -32.42px;
+    }
+
+    /* Mobile nav — drops from pill */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 80px; left: 16px; right: 16px;
+      background: rgba(11,11,11,0.97);
+      backdrop-filter: blur(24px) saturate(1.4);
+      -webkit-backdrop-filter: blur(24px) saturate(1.4);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 24px 24px;
+      z-index: 190;
+      flex-direction: column;
+      gap: 4px;
+      box-shadow: 0 16px 48px rgba(0,0,0,0.6);
+      animation: mobileNavIn 0.25s var(--ease-out) forwards;
+    }
+    @keyframes mobileNavIn {
+      from { opacity: 0; transform: scale(0.96) translateY(-8px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .mobile-nav.open { display: flex; }
+
+    .mobile-nav a {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 12px 8px;
+      border-bottom: 1px solid #1a1a1a;
+      border-radius: 8px;
+      transition: color 0.2s, background 0.2s;
+    }
+    .mobile-nav a:last-of-type { border-bottom: none; }
+    .mobile-nav a:hover { color: var(--white); background: rgba(255,255,255,0.04); }
+
+    /* ━━━━━━━━━━━━━━━━ BUTTONS ━━━━━━━━━━━━━━━━ */
+    /* ━━━━━━━━━━━━━━━━ SHIMMER BUTTON KEYFRAMES ━━━━━━━━━━━━━━━━ */
+    @keyframes shimmer-slide {
+      to { transform: translate(calc(100cqw - 100%), 0); }
+    }
+    @keyframes spin-around {
+      0%          { transform: translateZ(0) rotate(0deg); }
+      15%, 35%    { transform: translateZ(0) rotate(90deg); }
+      65%, 85%    { transform: translateZ(0) rotate(270deg); }
+      100%        { transform: translateZ(0) rotate(360deg); }
+    }
+
+    /* ━━━━━━━━━━━━━━━━ BTN-YELLOW (shimmer) ━━━━━━━━━━━━━━━━ */
+    .btn-yellow {
+      --shimmer-color: rgba(76,112,221,0.9);
+      --spread: 90deg;
+      --speed: 3s;
+      --cut: 3px;
+      --bg: #0B0B0B;
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      color: var(--white);
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 18px 40px;
+      border: 1px solid rgba(76,112,221,0.4);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+      background: var(--bg);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.25s;
+    }
+
+    /* spark track — container-type here so cqh works without collapsing the button */
+    .btn-yellow .shimmer-track {
+      position: absolute; inset: 0;
+      container-type: size;
+      z-index: -2;
+      overflow: visible;
+      pointer-events: none;
+    }
+    .btn-yellow .shimmer-track::before {
+      content: '';
+      display: block;
+      position: absolute; inset: 0;
+      height: 100cqh; aspect-ratio: 1;
+      animation: shimmer-slide var(--speed) ease-in-out infinite alternate;
+      filter: blur(2px);
+      overflow: visible;
+    }
+    .btn-yellow .shimmer-spin {
+      position: absolute;
+      inset: -100%; width: auto;
+      animation: spin-around calc(var(--speed) * 2) infinite linear;
+      background: conic-gradient(from calc(270deg - (var(--spread) * 0.5)), transparent 0, var(--shimmer-color) var(--spread), transparent var(--spread));
+    }
+
+    /* highlight overlay */
+    .btn-yellow .shimmer-highlight {
+      position: absolute; inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 -8px 10px rgba(76,112,221,0.15);
+      transition: box-shadow 0.3s ease;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* backdrop */
+    .btn-yellow .shimmer-bg {
+      position: absolute; z-index: -1;
+      background: var(--bg);
+      border-radius: calc(var(--radius-sm) - 2px);
+      inset: var(--cut);
+    }
+
+    .btn-yellow:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(76,112,221,0.35);
+    }
+    .btn-yellow:hover .shimmer-highlight { box-shadow: inset 0 -6px 10px rgba(76,112,221,0.3); }
+    .btn-yellow:active { transform: translateY(-1px); }
+    .btn-yellow:active .shimmer-highlight { box-shadow: inset 0 -10px 10px rgba(76,112,221,0.4); }
+
+    .btn-yellow > *:not(.shimmer-track):not(.shimmer-highlight):not(.shimmer-bg) { position: relative; z-index: 2; }
+    .btn-yellow > svg  { position: relative; z-index: 2; flex-shrink: 0; }
+    .btn-yellow > span { position: relative; z-index: 2; }
+
+    .btn-large { font-size: 18px !important; padding: 20px 52px !important; }
+
+    .plan-cta .btn-yellow { width: 100%; }
+
+    /* ── YELLOW CTA (about section) ── */
+    .btn-yellow-real {
+      --shimmer-color: rgba(255,210,0,0.9);
+      --spread: 90deg;
+      --speed: 3s;
+      --cut: 3px;
+      --bg: #0B0B0B;
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      color: #FFD200;
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 18px 40px;
+      border: 1px solid rgba(255,210,0,0.4);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+      background: var(--bg);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.25s;
+    }
+    .btn-yellow-real .shimmer-track {
+      position: absolute; inset: 0;
+      container-type: size;
+      z-index: -2;
+      overflow: visible;
+      pointer-events: none;
+    }
+    .btn-yellow-real .shimmer-spin {
+      position: absolute;
+      inset: -100%; width: auto;
+      animation: spin-around calc(var(--speed) * 2) infinite linear;
+      background: conic-gradient(from calc(270deg - (var(--spread) * 0.5)), transparent 0, var(--shimmer-color) var(--spread), transparent var(--spread));
+    }
+    .btn-yellow-real .shimmer-highlight {
+      position: absolute; inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 -8px 10px rgba(255,210,0,0.15);
+      transition: box-shadow 0.3s ease;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .btn-yellow-real .shimmer-bg {
+      position: absolute; z-index: -1;
+      background: var(--bg);
+      border-radius: calc(var(--radius-sm) - 2px);
+      inset: var(--cut);
+    }
+    .btn-yellow-real:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(255,210,0,0.35);
+    }
+    .btn-yellow-real:hover .shimmer-highlight { box-shadow: inset 0 -6px 10px rgba(255,210,0,0.3); }
+    .btn-yellow-real:active { transform: translateY(-1px); }
+    .btn-yellow-real:active .shimmer-highlight { box-shadow: inset 0 -10px 10px rgba(255,210,0,0.4); }
+    .btn-yellow-real > *:not(.shimmer-track):not(.shimmer-highlight):not(.shimmer-bg) { position: relative; z-index: 2; }
+    .btn-yellow-real > svg  { position: relative; z-index: 2; flex-shrink: 0; }
+    .btn-yellow-real > span { position: relative; z-index: 2; }
+    .plan-cta .btn-outline { width: 100%; }
+
+    /* ━━━━━━━━━━━━━━━━ BTN-OUTLINE (shimmer, darker) ━━━━━━━━━━━━━━━━ */
+    .btn-outline {
+      --shimmer-color: rgba(76,112,221,0.6);
+      --spread: 90deg;
+      --speed: 3.5s;
+      --cut: 2px;
+      --bg: transparent;
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--white);
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 17px 40px;
+      border: 1px solid rgba(76,112,221,0.35);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+      background: var(--bg);
+      transition: transform 0.2s var(--ease-out), box-shadow 0.25s, border-color 0.25s, color 0.25s;
+    }
+
+    .btn-outline .shimmer-track {
+      position: absolute; inset: 0;
+      container-type: size;
+      z-index: -2; overflow: visible; pointer-events: none;
+    }
+    .btn-outline .shimmer-track::before {
+      content: ''; display: block;
+      position: absolute; inset: 0;
+      height: 100cqh; aspect-ratio: 1;
+      animation: shimmer-slide var(--speed) ease-in-out infinite alternate;
+      filter: blur(2px); overflow: visible;
+    }
+    .btn-outline .shimmer-spin {
+      position: absolute;
+      inset: -100%;
+      width: auto;
+      animation: spin-around calc(var(--speed) * 2) infinite linear;
+      background: conic-gradient(from calc(270deg - (var(--spread) * 0.5)), transparent 0, var(--shimmer-color) var(--spread), transparent var(--spread));
+    }
+    .btn-outline .shimmer-highlight {
+      position: absolute; inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 -8px 10px rgba(76,112,221,0.08);
+      transition: box-shadow 0.3s ease;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .btn-outline .shimmer-bg {
+      position: absolute; z-index: -1;
+      background: rgba(76,112,221,0.04);
+      border-radius: calc(var(--radius-sm) - 1px);
+      inset: var(--cut);
+    }
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(76,112,221,0.15);
+    }
+    .btn-outline:hover .shimmer-highlight {
+      box-shadow: inset 0 -6px 10px rgba(76,112,221,0.15);
+    }
+    .btn-outline:active { transform: translateY(-1px); }
+
+    .btn-outline > svg { position: relative; z-index: 2; }
+    .btn-outline > span { position: relative; z-index: 2; }
+
+    /* ━━━━━━━━━━━━━━━━ HERO ━━━━━━━━━━━━━━━━ */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        linear-gradient(to right, rgba(11,11,11,0.97) 38%, rgba(11,11,11,0.55) 75%, rgba(11,11,11,0.15) 100%),
+        linear-gradient(to top, rgba(11,11,11,0.95) 0%, transparent 45%);
+    }
+
+    .hero-video {
+      position: absolute; inset: 0; z-index: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    /* Animated yellow line accent */
+    .hero-line {
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: linear-gradient(to bottom, transparent 0%, var(--accent) 35%, var(--accent) 65%, transparent 100%);
+      animation: lineSlide 4s ease-in-out infinite;
+    }
+
+    @keyframes lineSlide {
+      0%,100% { opacity: 0.3; transform: scaleY(0.5); }
+      50% { opacity: 1; transform: scaleY(1); }
+    }
+
+    .hero-content {
+      position: relative; z-index: 2;
+      padding: 148px 88px 108px;
+      max-width: 860px;
+    }
+
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 14px;
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 4.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 28px;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.2s forwards;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: block; width: 24px; height: 1px;
+      background: var(--accent);
+      opacity: 0.8;
+    }
+
+    .hero-h1 {
+      font-family: var(--font-head);
+      font-size: clamp(58px, 9vw, 128px);
+      font-weight: 900;
+      line-height: 0.93;
+      text-transform: uppercase;
+      letter-spacing: -2px;
+      margin-bottom: 32px;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.4s forwards;
+    }
+
+    .hero-h1 .accent {
+      display: block;
+      color: transparent;
+      -webkit-text-stroke: 2px var(--accent);
+      text-stroke: 2px var(--accent);
+      line-height: 1;
+    }
+
+    .hero-h1 .line3 {
+      display: block;
+      color: var(--white);
+    }
+
+    .hero-sub {
+      font-size: clamp(17px, 1.8vw, 20px);
+      color: var(--light);
+      max-width: 500px;
+      line-height: 1.75;
+      margin-bottom: 52px;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.6s forwards;
+      font-weight: 400;
+    }
+
+    .hero-btns {
+      display: flex; gap: 14px; flex-wrap: wrap;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.8s forwards;
+      margin-bottom: 72px;
+    }
+
+    /* Social proof badges */
+    .hero-proof {
+      display: flex; gap: 40px; flex-wrap: wrap;
+      opacity: 0;
+      animation: fadeUp 0.9s 1s forwards;
+    }
+
+    .proof-badge {
+      display: flex; align-items: center; gap: 12px;
+    }
+
+    .proof-num {
+      font-family: var(--font-head);
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+
+    .proof-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      line-height: 1.5;
+      max-width: 90px;
+    }
+
+    .proof-divider {
+      width: 1px;
+      height: 32px;
+      background: var(--border);
+      align-self: center;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero scroll cue */
+    .scroll-cue {
+      position: absolute;
+      bottom: 40px; left: 50%;
+      transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted);
+      animation: bounce 2.4s infinite;
+    }
+
+    .scroll-cue::after {
+      content: '';
+      display: block;
+      width: 1px; height: 44px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+    }
+
+    @keyframes bounce {
+      0%,100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(10px); }
+    }
+
+    /* ━━━━━━━━━━━━━━━━ SECTION COMMON ━━━━━━━━━━━━━━━━ */
+    .section { padding: 112px 88px; }
+
+    .section-eyebrow {
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 18px;
+      display: flex; align-items: center; gap: 14px;
+    }
+
+    .section-eyebrow::before {
+      content: ''; display: block;
+      width: 20px; height: 1.5px;
+      background: var(--accent);
+      opacity: 0.9;
+      border-radius: 2px;
+    }
+
+    .section-title {
+      font-family: var(--font-head);
+      font-size: clamp(42px, 5.5vw, 80px);
+      font-weight: 900;
+      line-height: 0.92;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      letter-spacing: -1px;
+    }
+
+    .section-title .yellow { color: var(--accent); }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 540px;
+      line-height: 1.8;
+      font-weight: 300;
+    }
+
+    /* Reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ━━━━━━━━━━━━━━━━ TICKER ━━━━━━━━━━━━━━━━ */
+    .ticker-wrap {
+      overflow: hidden;
+      background: var(--dark2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      white-space: nowrap;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      animation: ticker 26s linear infinite;
+    }
+
+    .ticker-item {
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-right: 64px;
+      display: flex; align-items: center; gap: 20px;
+    }
+
+    .ticker-item::before {
+      content: '';
+      display: inline-block;
+      width: 4px; height: 4px;
+      background: var(--accent);
+      border-radius: 50%;
+      opacity: 0.7;
+    }
+
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    /* ━━━━━━━━━━━━━━━━ ABOUT ━━━━━━━━━━━━━━━━ */
+    #about {
+      background: var(--dark1);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 88px;
+      align-items: center;
+      margin-top: 72px;
+    }
+
+    .about-img-wrap {
+      position: relative;
+    }
+
+    .about-img-frame {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .about-img-frame::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(11,11,11,0.65), transparent 55%);
+    }
+
+    .about-img-frame img {
+      width: 100%;
+      height: 580px;
+      object-fit: cover;
+      filter: contrast(1.05) saturate(0.8);
+      transition: transform 0.7s var(--ease-out);
+    }
+
+    .about-img-frame:hover img { transform: scale(1.03); }
+
+    /* Yellow border accent on image */
+    .about-img-frame::before {
+      content: '';
+      position: absolute;
+      top: -10px; left: -10px;
+      width: 48px; height: 48px;
+      border-top: 2px solid var(--accent);
+      border-left: 2px solid var(--accent);
+      z-index: 2;
+      border-radius: 1px;
+    }
+
+    .about-img-badge {
+      position: absolute;
+      bottom: 28px; right: -18px;
+      background: var(--accent);
+      color: var(--white);
+      padding: 20px 26px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      z-index: 3;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+    }
+
+    .about-img-badge .big {
+      font-family: var(--font-head);
+      font-size: 52px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .about-img-badge .small {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      line-height: 1.4;
+    }
+
+    .about-text .section-desc { margin-bottom: 44px; color: var(--light); max-width: 100%; }
+
+    .about-features {
+      display: flex; flex-direction: column; gap: 12px;
+      margin-bottom: 44px;
+    }
+
+    .about-feat {
+      display: flex; align-items: flex-start; gap: 18px;
+      padding: 18px 20px;
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.25s, transform 0.25s var(--ease-out), box-shadow 0.25s;
+    }
+
+    .about-feat:hover {
+      border-color: rgba(76,112,221,0.25);
+      transform: translateX(3px);
+      box-shadow: -3px 0 0 var(--accent), 0 8px 24px rgba(0,0,0,0.25);
+    }
+
+    .feat-icon {
+      width: 36px; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .about-feat:hover .feat-icon svg { transform: scale(1.15); }
+    .feat-icon svg { transition: transform 0.25s; }
+
+    .feat-title {
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .feat-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ━━━━━━━━━━━━━━━━ SERVICES ━━━━━━━━━━━━━━━━ */
+    #services {
+      background: var(--black);
+    }
+
+    .services-header {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; align-items: end;
+      margin-bottom: 64px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .service-card {
+      background: var(--dark1);
+      padding: 52px 48px;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      transition: background 0.3s;
+      text-align: center;
+    }
+
+    .service-card:hover { background: #151515; }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 0; height: 2px;
+      background: var(--accent);
+      transition: width 0.45s var(--ease-out);
+    }
+
+    .service-card:hover::after { width: 100%; }
+
+    .service-card-num {
+      font-family: var(--font-head);
+      font-size: 96px;
+      font-weight: 900;
+      color: rgba(255,255,255,0.03);
+      position: absolute;
+      top: 8px; right: 20px;
+      line-height: 1;
+      pointer-events: none;
+      transition: color 0.3s;
+      letter-spacing: -4px;
+    }
+
+    .service-card:hover .service-card-num { color: rgba(76,112,221,0.05); }
+
+    .service-icon-wrap {
+      width: 100%; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 28px;
+    }
+
+    .service-icon-wrap svg { transition: transform 0.3s; }
+    .service-card:hover .service-icon-wrap svg { transform: scale(1.12) translateY(-2px); }
+
+    .service-name {
+      font-family: var(--font-head);
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 16px;
+    }
+
+    .service-desc-text {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-weight: 300;
+    }
+
+    .service-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 28px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0.8;
+      transition: opacity 0.2s, gap 0.2s;
+    }
+
+    .service-link::after {
+      content: '↗';
+      font-size: 13px;
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .service-card:hover .service-link { opacity: 1; gap: 12px; }
+    .service-card:hover .service-link::after { transform: translateX(4px); }
+
+    /* ━━━━━━━━━━━━━━━━ BREAKABLE CARD KEYFRAMES ━━━━━━━━━━━━━━━━ */
+    @keyframes hover-wiggle {
+      0%, 100% { transform: rotate(-1deg); }
+      50%       { transform: rotate(1deg); }
+    }
+    @keyframes debris-fall {
+      0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(180deg); opacity: 0; }
+    }
+
+    /* ━━━━━━━━━━━━━━━━ BREAKABLE CARD LAYOUT ━━━━━━━━━━━━━━━━ */
+    .breakable-grid { align-items: start; }
+
+    .breakable-host {
+      position: relative;
+      height: 260px;
+      width: 100%;
+    }
+
+    /* Shadow / "Gone" remnant behind card */
+    .bc-shadow {
+      position: absolute; inset: 0;
+      background: #0e0e14;
+      border: 2px dashed #2a2a3a;
+      border-radius: 4px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      z-index: 0;
+    }
+    .bc-shadow-label {
+      font-family: var(--font-head);
+      font-size: 18px; font-weight: 900;
+      letter-spacing: 4px; text-transform: uppercase;
+      color: #38384a;
+    }
+    .bc-respawn-bar-wrap {
+      width: 80px; height: 6px;
+      border: 1px solid #2a2a3a;
+      background: #080810;
+      margin-top: 8px;
+      overflow: hidden;
+      border-radius: 2px;
+    }
+    .bc-respawn-bar {
+      height: 100%;
+      background: #38384a;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    /* Debris SVG layer */
+    .bc-debris-layer {
+      pointer-events: none;
+      position: absolute; inset: 0;
+      z-index: 50;
+      overflow: visible;
+    }
+
+    /* The interactive card itself */
+    .bc-card {
+      position: absolute; inset: 0; z-index: 10;
+      background: #fff;
+      border: 3px solid #000;
+      padding: 22px 24px;
+      cursor: grab;
+      user-select: none;
+      display: flex; flex-direction: column; justify-content: space-between;
+      overflow: hidden;
+      box-shadow: 4px 4px 0 #000;
+    }
+    .bc-card:active { cursor: grabbing; }
+    .bc-card-header {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      margin-bottom: 10px;
+    }
+    .bc-card-title {
+      font-family: var(--font-head);
+      font-size: 26px; font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+      line-height: 1;
+      color: #000;
+    }
+    .bc-dot {
+      width: 20px; height: 20px;
+      background: #000; border-radius: 50%; flex-shrink: 0;
+    }
+    .bc-stat {
+      display: inline-block;
+      font-family: var(--font-head);
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      color: #000;
+      background: #f0f0f0;
+      border: 1.5px solid #000;
+      padding: 3px 8px; border-radius: 2px;
+      margin-bottom: 10px;
+    }
+    .bc-quote {
+      font-size: 12px;
+      color: #333;
+      font-style: italic;
+      line-height: 1.6;
+      flex: 1;
+    }
+    .bc-footer {
+      margin-top: 12px;
+      border-top: 1.5px solid #000;
+      padding-top: 8px;
+      display: flex; justify-content: space-between;
+      font-family: monospace;
+      font-size: 10px; text-transform: uppercase;
+      color: #000;
+    }
+    .bc-dmg { color: #000; }
+    .bc-dmg.danger { color: #c00; font-weight: 700; }
+
+    /* Crack SVG overlay */
+    .bc-cracks {
+      position: absolute; inset: 0;
+      pointer-events: none;
+      z-index: 20;
+      width: 100%; height: 100%;
+    }
+
+    /* Wiggle when idle */
+    .bc-card.idle-wiggle {
+      animation: hover-wiggle 0.8s ease-in-out infinite;
+    }
+
+    /* Hint text below grid */
+    .breakable-hint {
+      text-align: center;
+      font-size: 11px; font-weight: 600;
+      letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--muted);
+      margin-top: -36px;
+      margin-bottom: 48px;
+    }
+
+    /* ━━━━━━━━━━━━━━━━ RESULTS ━━━━━━━━━━━━━━━━ */
+    #results {
+      background: var(--dark1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #results::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%; transform: translateX(-50%);
+      width: 1000px; height: 600px;
+      background: radial-gradient(ellipse, rgba(76,112,221,0.06) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .results-header {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 60px; align-items: end;
+      margin-bottom: 64px;
+    }
+
+    .transformations-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 64px;
+    }
+
+    .transformation-card {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform 0.35s var(--ease-out), box-shadow 0.35s, border-color 0.25s;
+    }
+
+    .transformation-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.6);
+      border-color: rgba(76,112,221,0.18);
+    }
+
+    .before-after {
+      display: grid; grid-template-columns: 1fr 1fr;
+      height: 480px;
+    }
+
+    .ba-panel {
+      position: relative; overflow: hidden;
+      background: var(--dark2);
+    }
+
+    .ba-panel img {
+      width: 100%; height: 100%;
+      object-fit: contain;
+      filter: grayscale(0.25);
+      transition: filter 0.3s;
+    }
+
+    .transformation-card:hover .ba-panel img { filter: grayscale(0); }
+
+    .ba-label {
+      position: absolute;
+      bottom: 10px; left: 10px;
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 2px;
+    }
+
+    .ba-label.before {
+      background: rgba(0,0,0,0.75);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .ba-label.after {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    .tc-body { padding: 24px 26px; }
+
+    .tc-name {
+      font-family: var(--font-head);
+      font-size: 17px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+    }
+
+    .tc-stat {
+      display: inline-block;
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-glow);
+      padding: 4px 10px;
+      border-radius: 3px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(76,112,221,0.12);
+    }
+
+    .tc-quote {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.75;
+      font-style: italic;
+      font-weight: 300;
+    }
+
+    /* Testimonial slider */
+    .testi-row {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .testi-card {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px;
+      position: relative;
+      transition: border-color 0.3s, transform 0.3s var(--ease-out), box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .testi-card::before {
+      content: '\201C';
+      position: absolute;
+      top: 16px; right: 28px;
+      font-family: Georgia, serif;
+      font-size: 88px;
+      color: var(--accent);
+      opacity: 0.08;
+      line-height: 1;
+      transition: opacity 0.3s;
+    }
+
+    .testi-card:hover {
+      border-color: rgba(76,112,221,0.25);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(0,0,0,0.4);
+    }
+
+    .testi-card:hover::before { opacity: 0.14; }
+
+    .testi-stars {
+      display: flex; gap: 3px;
+      margin-bottom: 18px;
+    }
+
+    .testi-stars svg {
+      width: 14px; height: 14px;
+      fill: var(--accent);
+    }
+
+    .testi-text {
+      font-size: 14px;
+      color: var(--light);
+      line-height: 1.85;
+      font-style: italic;
+      margin-bottom: 28px;
+      font-weight: 300;
+    }
+
+    .testi-author {
+      display: flex; align-items: center; gap: 14px;
+    }
+
+    .testi-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: rgba(76,112,221,0.08);
+      border: 1px solid rgba(76,112,221,0.20);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-head);
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--accent);
+      flex-shrink: 0;
+      letter-spacing: 0.5px;
+    }
+
+    .testi-name {
+      font-family: var(--font-head);
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .testi-city { font-size: 11px; color: var(--muted); margin-top: 2px; letter-spacing: 0.5px; }
+
+    /* ━━━━━━━━━━━━━━━━ PROGRAMS ━━━━━━━━━━━━━━━━ */
+    #programs {
+      background: var(--black);
+    }
+
+    .programs-header { text-align: center; margin-bottom: 72px; }
+    .programs-header .section-desc { margin: 0 auto; }
+    .programs-header .section-eyebrow { justify-content: center; }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .plan-card {
+      background: var(--dark1);
+      border: 1px solid rgba(76,112,221,0.40);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      transition: transform 0.35s var(--ease-out), box-shadow 0.35s, border-color 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 28px 70px rgba(0,0,0,0.5);
+      border-color: rgba(76,112,221,0.25);
+    }
+
+    .plan-card.featured {
+      border-color: rgba(76,112,221,0.40);
+      background: #131310;
+    }
+
+    .plan-top-bar {
+      height: 3px;
+      background: var(--border);
+    }
+
+    .plan-card.featured .plan-top-bar {
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+
+    .plan-badge {
+      position: absolute;
+      top: 20px; right: 20px;
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: var(--accent);
+      color: var(--white);
+      padding: 5px 14px;
+      border-radius: var(--radius-sm);
+    }
+
+    .plan-body { padding: 40px 36px; display: flex; flex-direction: column; height: 100%; }
+
+    .plan-features { flex: 1; }
+
+    .plan-name {
+      font-family: var(--font-head);
+      font-size: 30px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .plan-tagline { font-size: 13px; color: var(--muted); margin-bottom: 36px; font-weight: 300; }
+
+    .plan-features {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 14px;
+      margin-bottom: 44px;
+    }
+
+    .plan-features li {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 14px; color: var(--light);
+      line-height: 1.5;
+    }
+
+    .plan-features li::before {
+      content: '';
+      display: block;
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      margin-top: 8px;
+      opacity: 0.9;
+    }
+
+    .plan-cta {
+      display: block;
+      text-align: center;
+    }
+
+    .plan-cta .btn-yellow { width: 100%; justify-content: center; }
+    .plan-cta .btn-outline { width: 100%; justify-content: center; }
+
+    /* ━━━━━━━━━━━━━━━━ WHY ━━━━━━━━━━━━━━━━ */
+    #why {
+      background: var(--dark1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #why::before {
+      content: '';
+      position: absolute;
+      bottom: 0; right: 0;
+      width: 600px; height: 600px;
+      background: radial-gradient(ellipse at bottom right, rgba(76,112,221,0.05) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 88px;
+      align-items: center;
+    }
+
+    .why-image {
+      position: relative;
+    }
+
+    .why-image img {
+      width: 100%;
+      height: auto;
+      max-height: 700px;
+      object-fit: contain;
+      border-radius: var(--radius-md);
+      filter: contrast(1.05) saturate(0.8);
+      transition: transform 0.6s var(--ease-out);
+    }
+
+    .why-image:hover img { transform: scale(1.02); }
+
+    @media (min-width: 769px) {
+      .why-image img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+    }
+
+    .why-image::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(11,11,11,0.20), transparent);
+      border-radius: var(--radius-md);
+    }
+
+    .why-features {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 52px;
+    }
+
+    .why-feat {
+      padding: 24px 22px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.02) 60%, rgba(76,112,221,0.06) 100%);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: var(--radius-md);
+      backdrop-filter: blur(16px) saturate(1.6);
+      -webkit-backdrop-filter: blur(16px) saturate(1.6);
+      box-shadow:
+        0 4px 24px rgba(0,0,0,0.35),
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        inset 0 -1px 0 rgba(0,0,0,0.2);
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s, transform 0.25s var(--ease-out), box-shadow 0.25s;
+    }
+
+    .why-feat::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -60%;
+      width: 45%; height: 100%;
+      background: linear-gradient(105deg, transparent 0%, rgba(255,255,255,0.08) 50%, transparent 100%);
+      transform: skewX(-15deg);
+      pointer-events: none;
+    }
+
+    .why-feat::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+      pointer-events: none;
+    }
+
+    .why-feat:hover {
+      border-color: rgba(76,112,221,0.45);
+      transform: translateY(-4px);
+      box-shadow:
+        0 20px 48px rgba(0,0,0,0.45),
+        0 0 0 1px rgba(76,112,221,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.18),
+        inset 0 -1px 0 rgba(0,0,0,0.2);
+      background: linear-gradient(135deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.04) 60%, rgba(76,112,221,0.10) 100%);
+    }
+
+    .why-feat-icon {
+      width: 100%; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .why-feat-icon svg { transition: transform 0.25s; }
+    .why-feat:hover .why-feat-icon svg { transform: scale(1.15); }
+
+    .why-feat-title {
+      font-family: var(--font-head);
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+      color: var(--white);
+      text-align: center;
+    }
+
+    .why-feat-desc { font-size: 13px; color: var(--muted); line-height: 1.7; font-weight: 300; }
+
+    /* ━━━━━━━━━━━━━━━━ CTA SECTION ━━━━━━━━━━━━━━━━ */
+    #cta {
+      position: relative;
+      overflow: hidden;
+      padding: 128px 88px;
+      text-align: center;
+      background:
+        linear-gradient(rgba(11,11,11,0.90), rgba(11,11,11,0.90)),
+        url('./img/cta-bg.jpg') center/cover;
+    }
+
+    #cta::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--accent), transparent);
+    }
+
+    #cta::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(76,112,221,0.25), transparent);
+    }
+
+    #cta .section-title { font-size: clamp(48px, 7vw, 96px); }
+
+    .cta-desc { font-size: 17px; color: var(--muted); max-width: 500px; margin: 24px auto 52px; line-height: 1.8; font-weight: 300; }
+
+    .cta-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+    /* ━━━━━━━━━━━━━━━━ CONTACT ━━━━━━━━━━━━━━━━ */
+    #contact {
+      background: var(--dark1);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      margin-top: 72px;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 22px 26px;
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.25s, transform 0.25s var(--ease-out);
+      text-decoration: none;
+      color: inherit;
+      cursor: default;
+    }
+
+    a.contact-item { cursor: pointer; }
+
+    .contact-item:hover {
+      border-color: rgba(76,112,221,0.30);
+      transform: translateX(4px);
+    }
+
+    .contact-icon {
+      width: 40px; height: 40px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg {
+      width: 26px !important;
+      height: 26px !important;
+    }
+
+    .contact-item-label {
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+      opacity: 0.9;
+    }
+
+    .contact-item-val {
+      font-family: var(--font-head);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--white);
+    }
+
+    .contact-form {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 44px;
+    }
+
+    .form-title {
+      font-family: var(--font-head);
+      font-size: 20px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      margin-bottom: 32px;
+      color: var(--white);
+    }
+
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .form-input {
+      width: 100%;
+      background: var(--dark3);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 15px 18px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--white);
+      transition: border-color 0.25s, box-shadow 0.25s;
+      outline: none;
+    }
+
+    .form-input:focus {
+      border-color: rgba(76,112,221,0.40);
+      box-shadow: 0 0 0 3px rgba(76,112,221,0.05);
+    }
+
+    .form-input::placeholder { color: var(--mid); }
+
+    textarea.form-input { resize: vertical; min-height: 120px; }
+
+    /* ━━━━━━━━━━━━━━━━ FOOTER ━━━━━━━━━━━━━━━━ */
+    footer {
+      background: var(--black);
+      border-top: 1px solid var(--border);
+      padding: 72px 88px 36px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 64px;
+      margin-bottom: 56px;
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-big);
+      font-size: 22px;
+      letter-spacing: 4px;
+      color: var(--white);
+      display: block;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    .footer-brand p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 260px;
+      margin-bottom: 28px;
+      font-weight: 300;
+    }
+
+    .footer-social {
+      display: flex; gap: 10px;
+    }
+
+    .footer-social a {
+      width: 36px; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0.6;
+      transition: opacity 0.2s, transform 0.25s var(--ease-out);
+    }
+
+    .footer-social a:hover {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+    
+    .footer-social a:hover svg { filter: brightness(1.3); }
+    
+    .footer-social a svg { width: 22px !important; height: 22px !important; }
+
+    .footer-col h5 {
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+
+    .footer-col ul a {
+      font-size: 13px;
+      color: var(--muted);
+      transition: color 0.2s;
+      font-weight: 300;
+    }
+
+    .footer-col ul a:hover { color: var(--white); }
+
+    /* Footer Map */
+    .footer-map {
+      margin-bottom: 44px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .footer-map-label {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 28px;
+      background: var(--dark2);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .footer-map-label > .map-pin-icon { 
+      width: 20px; height: 20px;
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    .footer-map-title {
+      font-family: var(--font-head);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .footer-map-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+      font-weight: 300;
+    }
+
+    .footer-map-btn {
+      margin-left: auto;
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--white);
+      background: var(--accent);
+      padding: 9px 20px;
+      border-radius: var(--radius-sm);
+      transition: opacity 0.2s, transform 0.2s var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .footer-map-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+
+    .footer-map-frame {
+      height: 280px;
+      width: 100%;
+      position: relative;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11px;
+      color: var(--mid);
+      letter-spacing: 0.5px;
+    }
+
+    /* ━━━━━━━━━━━━━━━━ FLOATING WA BUTTON ━━━━━━━━━━━━━━━━ */
+    .wa-float {
+      position: fixed;
+      bottom: 32px; right: 32px;
+      z-index: 300;
+      width: 56px; height: 56px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+      cursor: pointer;
+      transition: transform 0.25s var(--ease-out), box-shadow 0.25s;
+      animation: waPulse 3.5s ease infinite;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 40px rgba(76,112,221,0.55);
+    }
+
+    .wa-float svg { width: 28px; height: 28px; fill: white; }
+
+    @keyframes waPulse {
+      0%,100% { box-shadow: 0 6px 24px rgba(76,112,221,0.4); }
+      50% { box-shadow: 0 6px 40px rgba(76,112,221,0.65), 0 0 0 8px rgba(76,112,221,0.08); }
+    }
+
+    /* ━━━━━━━━━━━━━━━━ RESPONSIVE ━━━━━━━━━━━━━━━━ */
+    @media (max-width: 1024px) {
+      .section { padding: 88px 48px; }
+      #navbar { padding: 0 36px; }
+      .hero-content { padding: 128px 48px 88px; }
+      .about-grid, .why-grid, .contact-grid { gap: 56px; }
+      footer { padding: 56px 48px 32px; }
+      #cta { padding: 108px 48px; }
+    }
+
+    @media (max-width: 768px) {
+      #navbar { padding: 0 24px; height: 68px; }
+
+      .nav-toggle-mobile { display: flex !important; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .section { padding: 80px 24px; }
+      .hero-content { padding: 120px 24px 80px; }
+      .about-grid, .why-grid, .contact-grid, .services-header, .results-header { grid-template-columns: 1fr; }
+      .services-grid, .testi-row, .why-features { grid-template-columns: 1fr; }
+      .plans-grid { grid-template-columns: 1fr !important; }
+      .transformations-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+      footer { padding: 48px 24px 28px; }
+      #cta { padding: 88px 24px; }
+      .about-img-badge { right: 0; }
+      .hero-proof { gap: 24px; }
+      .proof-divider { display: none; }
+      .services-grid { border-radius: var(--radius-sm); }
+    }
+
+    @media (max-width: 480px) {
+      .footer-top { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; }
+      .cta-btns { flex-direction: column; align-items: center; }
+      .hero-h1 { letter-spacing: -1px; }
+    }
+  </style>
+</head>
+<body class="lang-es">
+
+<!-- ═══════ FLOATING WHATSAPP ═══════ -->
+<a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20me%20interesa%20una%20asesor%C3%ADa%20gratuita" target="_blank" class="wa-float" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- ═══════ NAVBAR ═══════ -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">IVAN JIMENEZ <span>|| APEX</span></a>
+
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#about" data-es>Sobre Mí</a><a href="#about" data-en>About</a></li>
+      <li><a href="#services" data-es>Servicios</a><a href="#services" data-en>Services</a></li>
+      <li><a href="#results" data-es>Resultados</a><a href="#results" data-en>Results</a></li>
+      <li><a href="#programs" data-es>Programas</a><a href="#programs" data-en>Programs</a></li>
+      <li><a href="#contact" data-es>Contacto</a><a href="#contact" data-en>Contact</a></li>
+      <li><a href="#ubicacion" data-es>Ubicación</a><a href="#ubicacion" data-en>Location</a></li>
+    </ul>
+
+    <div class="nav-toggle-mobile">
+      <button class="lang-btn active" id="nb-btn-es" onclick="setLang('es')">ES</button>
+      <button class="lang-btn" id="nb-btn-en" onclick="setLang('en')">EN</button>
+    </div>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <svg viewBox="0 0 32 32">
+        <path class="hb-top" d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"/>
+        <path d="M7 16 27 16"/>
+      </svg>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#about" onclick="toggleMobile()"><span data-es>Sobre Mí</span><span data-en>About</span></a>
+  <a href="#services" onclick="toggleMobile()"><span data-es>Servicios</span><span data-en>Services</span></a>
+  <a href="#results" onclick="toggleMobile()"><span data-es>Resultados</span><span data-en>Results</span></a>
+  <a href="#programs" onclick="toggleMobile()"><span data-es>Programas</span><span data-en>Programs</span></a>
+  <a href="#contact" onclick="toggleMobile()"><span data-es>Contacto</span><span data-en>Contact</span></a>
+  <a href="#ubicacion" onclick="toggleMobile()"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:6px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-es>Ubicación</span><span data-en>Location</span></a>
+  <div class="lang-toggle" style="align-self:flex-start">
+    <button class="lang-btn active" id="m-btn-es" onclick="setLang('es')">ES</button>
+    <button class="lang-btn" id="m-btn-en" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="./images/hero-bg-opt.mp4" type="video/mp4">
+  </video>
+  <div class="hero-bg"></div>
+  <div class="hero-line"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span data-es>Entrenador Personal · Ciudad de Panamá</span>
+      <span data-en>Personal Trainer · Panama City</span>
+    </div>
+
+    <h1 class="hero-h1">
+      <span data-es>TRANSFORMA<br><span class="accent">TU CUERPO</span><span class="line3">Y TU MENTE</span></span>
+      <span data-en>TRANSFORM<br><span class="accent">YOUR BODY</span><span class="line3">AND MIND</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      <span data-es>Entrenamiento personalizado, coaching online y transformación física con Iván Jimenez.</span>
+      <span data-en>Personalized training, online coaching and physical transformation with Iván Jimenez.</span>
+    </p>
+
+    <div class="hero-btns">
+      <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20quiero%20agendar%20mi%20asesor%C3%ADa%20gratis" target="_blank" class="btn-yellow">
+        <span data-es>AGENDA TU EVALUACIÓN GRATIS</span>
+        <span data-en>SCHEDULE FREE EVALUATION</span>
+      </a>
+    </div>
+
+    <div class="hero-proof">
+      <div class="proof-badge">
+        <div class="proof-num">10+</div>
+        <div class="proof-label">
+          <span data-es>Años de experiencia</span>
+          <span data-en>Years experience</span>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-badge">
+        <div class="proof-num">200+</div>
+        <div class="proof-label">
+          <span data-es>Clientes transformados</span>
+          <span data-en>Clients transformed</span>
+        </div>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-badge">
+        <div class="proof-num">100%</div>
+        <div class="proof-label">
+          <span data-es>Entrenamientos personalizados</span>
+          <span data-en>Personalized programs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">Scroll</div>
+</section>
+
+<!-- ═══════ TICKER ═══════ -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <!-- ES -->
+    <span class="ticker-item" data-es>Entrenamiento Personalizado</span>
+    <span class="ticker-item" data-es>Coaching Online</span>
+    <span class="ticker-item" data-es>Transformación Física</span>
+    <span class="ticker-item" data-es>Planes Nutricionales</span>
+    <span class="ticker-item" data-es>Resultados Reales</span>
+    <span class="ticker-item" data-es>Ciudad de Panamá</span>
+    <!-- EN -->
+    <span class="ticker-item" data-en>Personalized Training</span>
+    <span class="ticker-item" data-en>Online Coaching</span>
+    <span class="ticker-item" data-en>Physical Transformation</span>
+    <span class="ticker-item" data-en>Nutrition Plans</span>
+    <span class="ticker-item" data-en>Real Results</span>
+    <span class="ticker-item" data-en>Panama City</span>
+    <!-- Repeat for seamless loop -->
+    <span class="ticker-item" data-es>Entrenamiento Personalizado</span>
+    <span class="ticker-item" data-es>Coaching Online</span>
+    <span class="ticker-item" data-es>Transformación Física</span>
+    <span class="ticker-item" data-es>Planes Nutricionales</span>
+    <span class="ticker-item" data-es>Resultados Reales</span>
+    <span class="ticker-item" data-es>Ciudad de Panamá</span>
+    <span class="ticker-item" data-en>Personalized Training</span>
+    <span class="ticker-item" data-en>Online Coaching</span>
+    <span class="ticker-item" data-en>Physical Transformation</span>
+    <span class="ticker-item" data-en>Nutrition Plans</span>
+    <span class="ticker-item" data-en>Real Results</span>
+    <span class="ticker-item" data-en>Panama City</span>
+  </div>
+</div>
+
+<!-- ═══════ ABOUT ═══════ -->
+<section class="section" id="about">
+  <div class="section-eyebrow">
+    <span data-es>Conoce a Iván</span>
+    <span data-en>About Iván</span>
+  </div>
+  <h2 class="section-title reveal">
+    <span data-es>Conoce a Iván <span class="yellow">Jimenez</span></span>
+    <span data-en>Meet Iván <span class="yellow">Jimenez</span></span>
+  </h2>
+
+  <div class="about-grid">
+    <div class="about-img-wrap reveal reveal-delay-1">
+      <div class="about-img-frame">
+        <img src="images/ivan-about.jpg" alt="Iván Jimenez - Personal Trainer"/>
+      </div>
+      <div class="about-img-badge">
+        <div class="big">10+</div>
+        <div class="small" data-es>Años de<br>Experiencia</div>
+        <div class="small" data-en>Years of<br>Experience</div>
+      </div>
+    </div>
+
+    <div class="about-text reveal reveal-delay-2">
+      <p class="section-desc" data-es>
+        Más de 10 años transformando cuerpos y mentalidades en Ciudad de Panamá. Con certificación profesional en entrenamiento físico, Iván ha ayudado a cientos de hombres y mujeres a alcanzar sus metas fitness con un enfoque completamente personalizado.
+      </p>
+      <p class="section-desc" data-en>
+        Over 10 years transforming bodies and mindsets in Panama City. With professional certification in physical training, Iván has helped hundreds of men and women reach their fitness goals with a completely personalized approach.
+      </p>
+
+      <div class="about-features">
+        <div class="about-feat">
+          <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <div>
+            <div class="feat-title" data-es>Certificación Profesional</div>
+            <div class="feat-title" data-en>Professional Certification</div>
+            <div class="feat-desc" data-es>Certificado en entrenamiento físico con formación continua en las últimas metodologías.</div>
+            <div class="feat-desc" data-en>Certified in physical training with ongoing education in the latest methodologies.</div>
+          </div>
+        </div>
+        <div class="about-feat">
+          <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+          <div>
+            <div class="feat-title" data-es>Enfoque Personalizado</div>
+            <div class="feat-title" data-en>Personalized Approach</div>
+            <div class="feat-desc" data-es>Cada programa se diseña desde cero según tus metas, historial y estilo de vida.</div>
+            <div class="feat-desc" data-en>Every program is designed from scratch based on your goals, history, and lifestyle.</div>
+          </div>
+        </div>
+        <div class="about-feat">
+          <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+          <div>
+            <div class="feat-title" data-es>Resultados Comprobados</div>
+            <div class="feat-title" data-en>Proven Results</div>
+            <div class="feat-desc" data-es>Más de 500 clientes con transformaciones reales y medibles en cuerpo y rendimiento.</div>
+            <div class="feat-desc" data-en>Over 500 clients with real, measurable transformations in body and performance.</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20tus%20servicios" target="_blank" class="btn-yellow-real" style="width:100%;justify-content:center;">
+        <span>CONTÁCTAME</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SERVICES ═══════ -->
+<section class="section" id="services">
+  <div class="services-header">
+    <div>
+      <div class="section-eyebrow">
+        <span data-es>Servicios</span>
+        <span data-en>Services</span>
+      </div>
+      <h2 class="section-title reveal">
+        <span data-es>Lo que <span class="yellow">Ofrezco</span></span>
+        <span data-en>What I <span class="yellow">Offer</span></span>
+      </h2>
+    </div>
+    <p class="section-desc reveal reveal-delay-1">
+      <span data-es>Servicios diseñados para cada tipo de cliente — desde quienes buscan ganar músculo hasta quienes necesitan coaching online de alto nivel.</span>
+      <span data-en>Services designed for every type of client — from those looking to gain muscle to those who need high-level online coaching.</span>
+    </p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-card-num">01</div>
+      <div class="service-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16M18 4v16"/><path d="M4 8h4M4 16h4M16 8h4M16 16h4"/><path d="M8 12h8"/></svg></div>
+      <div class="service-name" data-es>Entrenamiento Personal</div>
+      <div class="service-name" data-en>Personal Training</div>
+      <p class="service-desc-text" data-es>Entrenamiento personalizado presencial para ayudarte a ganar músculo, perder grasa y mejorar tu rendimiento físico.</p>
+      <p class="service-desc-text" data-en>Personalized in-person training to help you gain muscle, lose fat and improve your physical performance.</p>
+      <a href="https://wa.me/50762523772" target="_blank" class="service-link">
+        <span data-es>Consultar</span>
+        <span data-en>Inquire</span>
+      </a>
+    </div>
+
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-card-num">02</div>
+      <div class="service-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+      <div class="service-name" data-es>Coaching Online</div>
+      <div class="service-name" data-en>Online Coaching</div>
+      <p class="service-desc-text" data-es>Coaching online con seguimiento constante, rutinas personalizadas y soporte directo vía WhatsApp.</p>
+      <p class="service-desc-text" data-en>Online coaching with constant follow-up, personalized routines and direct support via WhatsApp.</p>
+      <a href="https://wa.me/50762523772" target="_blank" class="service-link">
+        <span data-es>Consultar</span>
+        <span data-en>Inquire</span>
+      </a>
+    </div>
+
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-card-num">03</div>
+      <div class="service-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg></div>
+      <div class="service-name" data-es>Planes Nutricionales</div>
+      <div class="service-name" data-en>Nutrition Plans</div>
+      <p class="service-desc-text" data-es>Planes nutricionales adaptados a tus objetivos físicos y estilo de vida para maximizar tus resultados.</p>
+      <p class="service-desc-text" data-en>Nutrition plans adapted to your physical goals and lifestyle to maximize your results.</p>
+      <a href="https://wa.me/50762523772" target="_blank" class="service-link">
+        <span data-es>Consultar</span>
+        <span data-en>Inquire</span>
+      </a>
+    </div>
+
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-card-num">04</div>
+      <div class="service-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+      <div class="service-name" data-es>Performance Training</div>
+      <div class="service-name" data-en>Performance Training</div>
+      <p class="service-desc-text" data-es>Programas completos para transformar tu cuerpo y mejorar tu salud con un plan integral de 90 días.</p>
+      <p class="service-desc-text" data-en>Complete programs to transform your body and improve your health with a comprehensive 90-day plan.</p>
+      <a href="https://wa.me/50762523772" target="_blank" class="service-link">
+        <span data-es>Consultar</span>
+        <span data-en>Inquire</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ RESULTS ═══════ -->
+<section class="section" id="results">
+  <div class="results-header">
+    <div>
+      <div class="section-eyebrow">
+        <span data-es>Transformaciones Reales</span>
+        <span data-en>Real Transformations</span>
+      </div>
+      <h2 class="section-title reveal">
+        <span data-es>Resultados <span class="yellow">Reales</span></span>
+        <span data-en>Real <span class="yellow">Results</span></span>
+      </h2>
+    </div>
+    <p class="section-desc reveal reveal-delay-1">
+      <span data-es>Estas no son fotos de revista. Son personas reales que confiaron en el proceso y lograron resultados extraordinarios.</span>
+      <span data-en>These aren't magazine photos. They're real people who trusted the process and achieved extraordinary results.</span>
+    </p>
+  </div>
+
+  <!-- Transformation cards -->
+  <div class="transformations-grid">
+    <div class="transformation-card reveal">
+      <div class="before-after">
+        <div class="ba-panel">
+          <img src="https://images.unsplash.com/photo-1589952283406-b53a7d1347e8?w=300&q=75" alt="Before"/>
+          <span class="ba-label before" data-es>Antes</span>
+          <span class="ba-label before" data-en>Before</span>
+        </div>
+        <div class="ba-panel">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=300&q=75" alt="After"/>
+          <span class="ba-label after" data-es>Después</span>
+          <span class="ba-label after" data-en>After</span>
+        </div>
+      </div>
+      <div class="tc-body">
+        <div class="tc-name">Carlos M.</div>
+        <span class="tc-stat" data-es>-15 kg en 3 meses</span>
+        <span class="tc-stat" data-en>-15 kg in 3 months</span>
+        <p class="tc-quote" data-es>"Iván cambió completamente mi forma de entrenar. Bajé 10 kilos y me siento mejor que nunca."</p>
+        <p class="tc-quote" data-en>"Iván completely changed my way of training. I lost 15kg and feel better than ever."</p>
+      </div>
+    </div>
+
+    <div class="transformation-card reveal reveal-delay-1">
+      <div class="before-after">
+        <div class="ba-panel">
+          <img src="images/gial antes.png" alt="Before"/>
+          <span class="ba-label before" data-es>Antes</span>
+          <span class="ba-label before" data-en>Before</span>
+        </div>
+        <div class="ba-panel">
+          <img src="images/gial despues.png" alt="After"/>
+          <span class="ba-label after" data-es>Después</span>
+          <span class="ba-label after" data-en>After</span>
+        </div>
+      </div>
+      <div class="tc-body">
+        <div class="tc-name">María L.</div>
+        <span class="tc-stat" data-es>+8 kg de músculo</span>
+        <span class="tc-stat" data-en>+8 kg muscle gain</span>
+        <p class="tc-quote" data-es>"El coaching online de Iván es increíble. Siempre disponible y los resultados hablan solos."</p>
+        <p class="tc-quote" data-en>"Iván's online coaching is incredible. Always available and the results speak for themselves."</p>
+      </div>
+    </div>
+
+    <div class="transformation-card reveal reveal-delay-2">
+      <div class="before-after">
+        <div class="ba-panel">
+          <img src="https://images.unsplash.com/photo-1549476464-37392f717541?w=300&q=75" alt="Before"/>
+          <span class="ba-label before" data-es>Antes</span>
+          <span class="ba-label before" data-en>Before</span>
+        </div>
+        <div class="ba-panel">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=300&q=75" alt="After"/>
+          <span class="ba-label after" data-es>Después</span>
+          <span class="ba-label after" data-en>After</span>
+        </div>
+      </div>
+      <div class="tc-body">
+        <div class="tc-name">Roberto A.</div>
+        <span class="tc-stat" data-es>90 días de transformación</span>
+        <span class="tc-stat" data-en>90-day transformation</span>
+        <p class="tc-quote" data-es>"El programa de 90 días fue un cambio total. Más energía, más músculo, mejor vida."</p>
+        <p class="tc-quote" data-en>"The 90-day program was a total change. More energy, more muscle, better life."</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials (Breakable Cards) -->
+  <div class="testi-row">
+    <div class="bc-testi-host reveal" style="position:relative;height:260px;">
+      <div class="bc-shadow" style="position:absolute;inset:0;background:#0e0e14;border:2px dashed #2a2a3a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:0;">
+        <span style="font-family:var(--font-head);font-size:18px;font-weight:900;letter-spacing:4px;text-transform:uppercase;color:#38384a;">Gone</span>
+        <div class="bc-respawn-bar-wrap" style="display:none;width:80px;height:6px;border:1px solid #2a2a3a;background:#080810;margin-top:8px;overflow:hidden;border-radius:2px;">
+          <div class="bc-respawn-bar" style="height:100%;background:#38384a;width:0%;transition:width 0.1s linear;"></div>
+        </div>
+      </div>
+      <div class="bc-debris-layer" style="pointer-events:none;position:absolute;inset:0;z-index:50;overflow:visible;"></div>
+      <div class="bc-card-testi bc-card idle-wiggle" style="position:absolute;inset:0;z-index:10;background:#0f1117;border:2px solid var(--border);border-radius:8px;padding:28px 30px;cursor:grab;user-select:none;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.5);">
+        <div>
+          <div class="testi-stars" style="display:flex;gap:3px;margin-bottom:14px;"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <p class="testi-text" data-es>"Iván cambió completamente mi forma de entrenar. Bajé 10 kilos y me siento mejor que nunca. El plan nutricional fue clave."</p>
+          <p class="testi-text" data-en>"Iván completely changed my approach to training. I lost 10 kilos and feel better than ever. The nutrition plan was key."</p>
+        </div>
+        <div class="testi-author" style="display:flex;align-items:center;gap:14px;">
+          <div class="testi-avatar">L</div>
+          <div>
+            <div class="testi-name">Luis Munoz</div>
+            <div class="testi-city" data-es>Ciudad de Panamá</div>
+            <div class="testi-city" data-en>Panama City</div>
+          </div>
+        </div>
+        <svg class="bc-cracks" style="position:absolute;inset:0;pointer-events:none;z-index:20;width:100%;height:100%;" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="crack-1" d="M0 20 L15 25 L8 40 L20 50" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-2" d="M50 100 L55 80 L45 70 L60 55" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-3" d="M20 0 L25 20 L40 25 L35 45 L50 50" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 2" vector-effect="non-scaling-stroke" style="opacity:0"/>
+        </svg>
+        <svg width="0" height="0" style="position:absolute"><defs><mask class="bc-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox"><rect x="0" y="0" width="1" height="1" fill="white"/></mask></defs></svg>
+        <div class="bc-red-overlay" style="position:absolute;inset:0;background:rgba(76,112,221,0.15);pointer-events:none;opacity:0;border-radius:8px;"></div>
+        <div class="bc-dmg-badge" style="position:absolute;bottom:10px;right:14px;font-family:monospace;font-size:9px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);opacity:0.6;">INTACT</div>
+      </div>
+    </div>
+
+    <div class="bc-testi-host reveal reveal-delay-1" style="position:relative;height:260px;">
+      <div class="bc-shadow" style="position:absolute;inset:0;background:#0e0e14;border:2px dashed #2a2a3a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:0;">
+        <span style="font-family:var(--font-head);font-size:18px;font-weight:900;letter-spacing:4px;text-transform:uppercase;color:#38384a;">Gone</span>
+        <div class="bc-respawn-bar-wrap" style="display:none;width:80px;height:6px;border:1px solid #2a2a3a;background:#080810;margin-top:8px;overflow:hidden;border-radius:2px;">
+          <div class="bc-respawn-bar" style="height:100%;background:#38384a;width:0%;transition:width 0.1s linear;"></div>
+        </div>
+      </div>
+      <div class="bc-debris-layer" style="pointer-events:none;position:absolute;inset:0;z-index:50;overflow:visible;"></div>
+      <div class="bc-card-testi bc-card idle-wiggle" style="position:absolute;inset:0;z-index:10;background:#0f1117;border:2px solid var(--border);border-radius:8px;padding:28px 30px;cursor:grab;user-select:none;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.5);">
+        <div>
+          <div class="testi-stars" style="display:flex;gap:3px;margin-bottom:14px;"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <p class="testi-text" data-es>"El coaching online de Iván es de otro nivel. Siempre disponible, siempre motivando. Mis resultados en 3 meses superaron lo que logré en años."</p>
+          <p class="testi-text" data-en>"Iván's online coaching is another level. Always available, always motivating. My 3-month results surpassed what I achieved in years."</p>
+        </div>
+        <div class="testi-author" style="display:flex;align-items:center;gap:14px;">
+          <div class="testi-avatar">S</div>
+          <div>
+            <div class="testi-name">Sebastian Rojas</div>
+            <div class="testi-city" data-es>Panamá · Online</div>
+            <div class="testi-city" data-en>Panama · Online</div>
+          </div>
+        </div>
+        <svg class="bc-cracks" style="position:absolute;inset:0;pointer-events:none;z-index:20;width:100%;height:100%;" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="crack-1" d="M0 20 L15 25 L8 40 L20 50" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-2" d="M50 100 L55 80 L45 70 L60 55" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-3" d="M20 0 L25 20 L40 25 L35 45 L50 50" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 2" vector-effect="non-scaling-stroke" style="opacity:0"/>
+        </svg>
+        <svg width="0" height="0" style="position:absolute"><defs><mask class="bc-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox"><rect x="0" y="0" width="1" height="1" fill="white"/></mask></defs></svg>
+        <div class="bc-red-overlay" style="position:absolute;inset:0;background:rgba(76,112,221,0.15);pointer-events:none;opacity:0;border-radius:8px;"></div>
+        <div class="bc-dmg-badge" style="position:absolute;bottom:10px;right:14px;font-family:monospace;font-size:9px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);opacity:0.6;">INTACT</div>
+      </div>
+    </div>
+
+    <div class="bc-testi-host reveal reveal-delay-2" style="position:relative;height:260px;">
+      <div class="bc-shadow" style="position:absolute;inset:0;background:#0e0e14;border:2px dashed #2a2a3a;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:0;">
+        <span style="font-family:var(--font-head);font-size:18px;font-weight:900;letter-spacing:4px;text-transform:uppercase;color:#38384a;">Gone</span>
+        <div class="bc-respawn-bar-wrap" style="display:none;width:80px;height:6px;border:1px solid #2a2a3a;background:#080810;margin-top:8px;overflow:hidden;border-radius:2px;">
+          <div class="bc-respawn-bar" style="height:100%;background:#38384a;width:0%;transition:width 0.1s linear;"></div>
+        </div>
+      </div>
+      <div class="bc-debris-layer" style="pointer-events:none;position:absolute;inset:0;z-index:50;overflow:visible;"></div>
+      <div class="bc-card-testi bc-card idle-wiggle" style="position:absolute;inset:0;z-index:10;background:#0f1117;border:2px solid var(--border);border-radius:8px;padding:28px 30px;cursor:grab;user-select:none;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.5);">
+        <div>
+          <div class="testi-stars" style="display:flex;gap:3px;margin-bottom:14px;"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <p class="testi-text" data-es>"Nunca pensé que a mis 45 años podría transformar mi cuerpo así. Iván tiene una metodología única que realmente funciona."</p>
+          <p class="testi-text" data-en>"I never thought that at 45 I could transform my body like this. Iván has a unique methodology that really works."</p>
+        </div>
+        <div class="testi-author" style="display:flex;align-items:center;gap:14px;">
+          <div class="testi-avatar">J</div>
+          <div>
+            <div class="testi-name">Jose Vanegas</div>
+            <div class="testi-city" data-es>Ciudad de Panamá</div>
+            <div class="testi-city" data-en>Panama City</div>
+          </div>
+        </div>
+        <svg class="bc-cracks" style="position:absolute;inset:0;pointer-events:none;z-index:20;width:100%;height:100%;" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="crack-1" d="M0 20 L15 25 L8 40 L20 50" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-2" d="M50 100 L55 80 L45 70 L60 55" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-3" d="M20 0 L25 20 L40 25 L35 45 L50 50" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 2" vector-effect="non-scaling-stroke" style="opacity:0"/>
+        </svg>
+        <svg width="0" height="0" style="position:absolute"><defs><mask class="bc-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox"><rect x="0" y="0" width="1" height="1" fill="white"/></mask></defs></svg>
+        <div class="bc-red-overlay" style="position:absolute;inset:0;background:rgba(76,112,221,0.15);pointer-events:none;opacity:0;border-radius:8px;"></div>
+        <div class="bc-dmg-badge" style="position:absolute;bottom:10px;right:14px;font-family:monospace;font-size:9px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);opacity:0.6;">INTACT</div>
+      </div>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-top:20px;" data-es>Arrastra las tarjetas para romperlas</p>
+  <p style="text-align:center;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-top:20px;" data-en>Drag the cards to break them</p>
+</section>
+
+<!-- ═══════ PROGRAMS ═══════ -->
+<section class="section" id="programs">
+  <div class="programs-header reveal">
+    <div class="section-eyebrow" style="justify-content:center">
+      <span data-es>Planes de Entrenamiento</span>
+      <span data-en>Training Plans</span>
+    </div>
+    <h2 class="section-title">
+      <span data-es>Elige Tu <span class="yellow">Plan</span></span>
+      <span data-en>Choose Your <span class="yellow">Plan</span></span>
+    </h2>
+    <p class="section-desc" data-es>Programas diseñados para distintos objetivos y niveles de compromiso.</p>
+    <p class="section-desc" data-en>Programs designed for different goals and levels of commitment.</p>
+  </div>
+
+  <div class="plans-grid" style="grid-template-columns: repeat(2, 1fr); gap: 24px;">
+
+    <!-- Plan Básico -->
+    <div class="plan-card reveal reveal-delay-1">
+      <div class="plan-top-bar" style="background:var(--accent)"></div>
+      <div class="plan-body">
+        <div class="plan-name" data-es>Plan Básico</div>
+        <div class="plan-name" data-en>Basic Plan</div>
+        <p class="plan-tagline" data-es>Ideal para personas que quieren empezar con una guía clara y efectiva.</p>
+        <p class="plan-tagline" data-en>Ideal for people who want to start with a clear and effective guide.</p>
+        <ul class="plan-features">
+          <li data-es>Rutina Personalizada</li>
+          <li data-en>Personalized Routine</li>
+          <li data-es>Entrenamiento personal</li>
+          <li data-en>Personal training</li>
+          <li data-es>3 días a la semana</li>
+          <li data-en>3 days per week</li>
+        </ul>
+        <div class="plan-price" style="font-family:var(--font-head);font-size:42px;font-weight:900;color:var(--white);letter-spacing:-1px;margin:20px 0 4px;">$250<span style="font-size:16px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px">/mes</span></div>
+        <div class="plan-cta">
+          <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20me%20interesa%20el%20Plan%20B%C3%A1sico" target="_blank" class="btn-yellow">
+            
+            <span data-es>Consultar Plan</span>
+            <span data-en>Inquire About Plan</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plan Premium -->
+    <div class="plan-card reveal reveal-delay-2">
+      <div class="plan-top-bar" style="background:var(--accent)"></div>
+      <div class="plan-body">
+        <div class="plan-name" data-es>Plan Premium</div>
+        <div class="plan-name" data-en>Premium Plan</div>
+        <p class="plan-tagline" data-es>Para quienes buscan un plan más completo y mayor personalización.</p>
+        <p class="plan-tagline" data-en>For those seeking a more complete plan with greater personalization.</p>
+        <ul class="plan-features">
+          <li data-es>Rutina Personalizada</li>
+          <li data-en>Personalized Routine</li>
+          <li data-es>Entrenamiento personal</li>
+          <li data-en>Personal training</li>
+          <li data-es>5 días a la semana</li>
+          <li data-en>5 days per week</li>
+          <li data-es>Acceso a la app APEX</li>
+          <li data-en>Access to APEX app</li>
+        </ul>
+        <div class="plan-price" style="font-family:var(--font-head);font-size:42px;font-weight:900;color:var(--white);letter-spacing:-1px;margin:20px 0 4px;">$300<span style="font-size:16px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px">/mes</span></div>
+        <div class="plan-cta">
+          <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20me%20interesa%20el%20Plan%20Premium" target="_blank" class="btn-yellow">
+            
+            <span data-es>Consultar Plan</span>
+            <span data-en>Inquire About Plan</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Online Coaching -->
+    <div class="plan-card reveal reveal-delay-3">
+      <div class="plan-top-bar" style="background:var(--accent)"></div>
+      <div class="plan-body">
+        <div class="plan-name" data-es>Online Coaching</div>
+        <div class="plan-name" data-en>Online Coaching</div>
+        <p class="plan-tagline" data-es>Acompañamiento online con seguimiento y ajustes para avanzar de forma constante.</p>
+        <p class="plan-tagline" data-en>Online coaching with follow-up and adjustments to keep you progressing consistently.</p>
+        <ul class="plan-features">
+          <li data-es>Rutina 100% personalizada</li>
+          <li data-en>100% personalized routine</li>
+          <li data-es>Seguimiento semanal por WhatsApp</li>
+          <li data-en>Weekly WhatsApp follow-up</li>
+          <li data-es>Videos explicativos de ejercicios</li>
+          <li data-en>Exercise explanation videos</li>
+          <li data-es>Ajustes de rutina</li>
+          <li data-en>Routine adjustments</li>
+          <li data-es>Soporte directo con Iván</li>
+          <li data-en>Direct support with Iván</li>
+        </ul>
+        <div class="plan-price" style="font-family:var(--font-head);font-size:42px;font-weight:900;color:var(--white);letter-spacing:-1px;margin:20px 0 4px;">$75<span style="font-size:16px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px">/mes</span></div>
+        <div class="plan-cta">
+          <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20me%20interesa%20el%20Online%20Coaching" target="_blank" class="btn-yellow">
+            
+            <span data-es>Consultar Plan</span>
+            <span data-en>Inquire About Plan</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plan Athlete -->
+    <div class="plan-card featured reveal reveal-delay-4">
+      <div class="plan-top-bar" style="background:var(--accent)"></div>
+      <div class="plan-badge" data-es>Alto Rendimiento</div>
+      <div class="plan-badge" data-en>High Performance</div>
+      <div class="plan-body">
+        <div class="plan-name" data-es>Plan Athlete</div>
+        <div class="plan-name" data-en>Athlete Plan</div>
+        <p class="plan-tagline" data-es>Pensado para personas que quieren rendir al máximo y llevar su físico o desempeño al siguiente nivel en disciplinas específicas.</p>
+        <p class="plan-tagline" data-en>Designed for people who want to perform at their peak and take their physique or performance to the next level in specific disciplines.</p>
+        <ul class="plan-features">
+          <li data-es>Programa específico por disciplina</li>
+          <li data-en>Discipline-specific program</li>
+          <li data-es>Análisis de rendimiento</li>
+          <li data-en>Performance analysis</li>
+          <li data-es>Seguimiento de métricas avanzadas</li>
+          <li data-en>Advanced metrics tracking</li>
+          <li data-es>Soporte directo con Iván</li>
+          <li data-en>Direct support with Iván</li>
+        </ul>
+        <div class="plan-price" style="font-family:var(--font-head);font-size:42px;font-weight:900;color:var(--white);letter-spacing:-1px;margin:20px 0 4px;">$75<span style="font-size:16px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px">/mes</span></div>
+        <div class="plan-cta">
+          <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20me%20interesa%20el%20Plan%20Athlete" target="_blank" class="btn-yellow">
+            
+            <span data-es>Consultar Plan</span>
+            <span data-en>Inquire About Plan</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ WHY ═══════ -->
+<section class="section" id="why">
+  <div class="why-grid">
+    <div class="why-image reveal">
+      <img src="images/ivan-why.jpg" alt="Training with Iván"/>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <div class="section-eyebrow">
+        <span data-es>Por Qué Iván</span>
+        <span data-en>Why Iván</span>
+      </div>
+      <h2 class="section-title">
+        <span data-es>Por Qué Entrenar<br><span class="yellow">Con Iván</span></span>
+        <span data-en>Why Train<br><span class="yellow">With Iván</span></span>
+      </h2>
+      <p class="section-desc" data-es>No todos los entrenadores son iguales. La diferencia está en el método, la experiencia y el compromiso con tu éxito.</p>
+      <p class="section-desc" data-en>Not all trainers are equal. The difference is in the method, experience and commitment to your success.</p>
+
+      <div class="why-features">
+        <div class="why-feat">
+          <div class="why-feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <div class="why-feat-title" data-es>10+ Años de Experiencia</div>
+          <div class="why-feat-title" data-en>10+ Years Experience</div>
+          <div class="why-feat-desc" data-es>Una década transformando cuerpos con metodología probada.</div>
+          <div class="why-feat-desc" data-en>A decade transforming bodies with proven methodology.</div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <div class="why-feat-title" data-es>Programas 100% Personalizados</div>
+          <div class="why-feat-title" data-en>100% Personalized Programs</div>
+          <div class="why-feat-desc" data-es>Nada genérico. Todo diseñado para ti específicamente.</div>
+          <div class="why-feat-desc" data-en>Nothing generic. Everything designed specifically for you.</div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+          <div class="why-feat-title" data-es>Resultados Reales y Medibles</div>
+          <div class="why-feat-title" data-en>Real, Measurable Results</div>
+          <div class="why-feat-desc" data-es>Seguimiento constante de métricas para garantizar tu progreso.</div>
+          <div class="why-feat-desc" data-en>Constant metric tracking to guarantee your progress.</div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.46 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.14"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.46 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.14"/></svg></div>
+          <div class="why-feat-title" data-es>Coaching Motivacional</div>
+          <div class="why-feat-title" data-en>Motivational Coaching</div>
+          <div class="why-feat-desc" data-es>El aspecto mental es tan importante como el físico. Iván trabaja ambos.</div>
+          <div class="why-feat-desc" data-en>The mental aspect is as important as the physical. Iván works both.</div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div class="why-feat-title" data-es>Salud y Rendimiento</div>
+          <div class="why-feat-title" data-en>Health & Performance</div>
+          <div class="why-feat-desc" data-es>Entrenar fuerte y vivir sano no son opuestos — son el mismo camino.</div>
+          <div class="why-feat-desc" data-en>Training hard and living healthy aren't opposites — they're the same path.</div>
+        </div>
+        <div class="why-feat">
+          <div class="why-feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div class="why-feat-title" data-es>Presencial y Online</div>
+          <div class="why-feat-title" data-en>In-Person & Online</div>
+          <div class="why-feat-desc" data-es>Entrena con Iván en Panamá o desde cualquier lugar del mundo.</div>
+          <div class="why-feat-desc" data-en>Train with Iván in Panama or from anywhere in the world.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section id="cta" style="position:relative; overflow:hidden;">
+  <!-- VIDEO DE FONDO -->
+  <video class="cta-video" autoplay muted loop playsinline
+    style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; opacity:0.75;">
+    <source src="images/cta-bg.mp4" type="video/mp4">
+  </video>
+  <!-- OVERLAY -->
+  <div style="position:absolute; inset:0; background:rgba(0,0,0,0.2); z-index:1;"></div>
+
+  <div class="reveal" style="text-align:center; position:relative; z-index:2;">
+    <div class="section-eyebrow" style="justify-content:center">
+      <span data-es>Próximo Paso</span>
+      <span data-en>Next Step</span>
+    </div>
+    <h2 class="section-title">
+      <span data-es>Empieza Tu <span class="yellow">Transformación</span> Hoy</span>
+      <span data-en>Start Your <span class="yellow">Transformation</span> Today</span>
+    </h2>
+    <p class="cta-desc" data-es>Agenda una asesoría gratuita y descubre cómo podemos transformar tu cuerpo. Sin compromiso, solo resultados.</p>
+    <p class="cta-desc" data-en>Schedule a free consultation and discover how we can transform your body. No commitment, just results.</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20quiero%20agendar%20mi%20asesor%C3%ADa%20gratuita" target="_blank" class="btn-yellow btn-large">
+        </span>
+        <span data-es>QUIERO UNA EVALUACIÓN GRATIS</span>
+        <span data-en>QUIERO UNA EVALUACIÓN GRATIS</span>
+      </a>
+    </div>
+    <p style="margin-top:24px; font-size:11px; color:var(--mid); letter-spacing:2px;" data-es>
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Ciudad de Panamá &nbsp;·&nbsp;
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.55 3.7a2 2 0 0 1 2-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11l-1.27 1.27a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2z"/></svg>+507 6252-3772 &nbsp;·&nbsp;
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@ivanfit07
+    </p>
+    <p style="margin-top:24px; font-size:11px; color:var(--mid); letter-spacing:2px;" data-en>
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Panama City &nbsp;·&nbsp;
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.55 3.7a2 2 0 0 1 2-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11l-1.27 1.27a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2z"/></svg>+507 6252-3772 &nbsp;·&nbsp;
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:middle;margin-right:4px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@ivanfit07
+    </p>
+  </div>
+</section>
+
+<!-- ═══════ CONTACT ═══════ -->
+<section class="section" id="contact">
+  <div class="section-eyebrow">
+    <span data-es>Contacto</span>
+    <span data-en>Contact</span>
+  </div>
+  <h2 class="section-title reveal">
+    <span data-es>Hablemos de <span class="yellow">tus metas</span></span>
+    <span data-en>Let's Talk About <span class="yellow">Your Goals</span></span>
+  </h2>
+
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="var(--accent)" xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <div>
+          <div class="contact-item-label">WhatsApp</div>
+          <div class="contact-item-val">+507 6252-3772</div>
+        </div>
+      </div>
+      <a href="https://instagram.com/ivanfit07" target="_blank" class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="var(--accent)" xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </div>
+        <div>
+          <div class="contact-item-label">Instagram</div>
+          <div class="contact-item-val">@ivanfit07</div>
+        </div>
+      </a>
+      <a href="https://www.tiktok.com/@ivan_javier7" target="_blank" class="contact-item">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="var(--accent)" xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>
+        </div>
+        <div>
+          <div class="contact-item-label">TikTok</div>
+          <div class="contact-item-val">@ivan_javier7</div>
+        </div>
+      </a>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        </div>
+        <div>
+          <div class="contact-item-label" data-es>Ubicación</div>
+          <div class="contact-item-label" data-en>Location</div>
+          <div class="contact-item-val" data-es>Ciudad de Panamá, Panamá</div>
+          <div class="contact-item-val" data-en>Panama City, Panama</div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/50762523772?text=Hola%20Iv%C3%A1n%2C%20quiero%20una%20asesor%C3%ADa%20gratuita" target="_blank" class="btn-yellow">
+        </span>
+        <span data-es>Escribir por WhatsApp</span>
+        <span data-en>Message on WhatsApp</span>
+      </a>
+
+    </div>
+
+    <div class="contact-form reveal reveal-delay-1">
+      <div class="form-title" data-es>Envía un Mensaje</div>
+      <div class="form-title" data-en>Send a Message</div>
+
+      <div class="form-group">
+        <label class="form-label" data-es>Nombre</label>
+        <label class="form-label" data-en>Name</label>
+        <input type="text" class="form-input" placeholder="Tu nombre" id="f-name"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-es>WhatsApp / Teléfono</label>
+        <label class="form-label" data-en>WhatsApp / Phone</label>
+        <input type="tel" class="form-input" placeholder="+507 ..." id="f-phone"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" data-es>¿Cuál es tu objetivo?</label>
+        <label class="form-label" data-en>What is your goal?</label>
+        <textarea class="form-input" id="f-goal" placeholder="Ej: Perder peso, ganar músculo, mejorar rendimiento..."></textarea>
+      </div>
+      <button class="btn-yellow" style="width:100%;" onclick="sendViaWA()">
+        </span>
+        <span data-es>Enviar por WhatsApp</span>
+        <span data-en>Send via WhatsApp</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="footer-brand-name">IVAN JIMENEZ <span style="color:var(--accent)">|| APEX</span></span>
+      <p data-es>Entrenador personal certificado en Ciudad de Panamá. Transformando cuerpos y vidas desde hace más de 10 años.</p>
+      <p data-en>Certified personal trainer in Panama City. Transforming bodies and lives for over 10 years.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/ivanfit07" target="_blank" title="Instagram"><svg viewBox="0 0 24 24" fill="var(--accent)" xmlns="http://www.w3.org/2000/svg" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="https://wa.me/50762523772" target="_blank" title="WhatsApp"><svg viewBox="0 0 24 24" fill="var(--accent)" xmlns="http://www.w3.org/2000/svg" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        <a href="https://www.tiktok.com/@ivan_javier7" target="_blank" title="TikTok"><svg viewBox="0 0 24 24" fill="var(--accent)" xmlns="http://www.w3.org/2000/svg" width="22" height="22"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5 data-es>Servicios</h5>
+      <h5 data-en>Services</h5>
+      <ul>
+        <li><a href="#services" data-es>Entrenamiento Personal</a><a href="#services" data-en>Personal Training</a></li>
+        <li><a href="#services" data-es>Coaching Online</a><a href="#services" data-en>Online Coaching</a></li>
+        <li><a href="#services" data-es>Planes Nutricionales</a><a href="#services" data-en>Nutrition Plans</a></li>
+        <li><a href="#services" data-es>Transformación Física</a><a href="#services" data-en>Body Transformation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5 data-es>Navegación</h5>
+      <h5 data-en>Navigation</h5>
+      <ul>
+        <li><a href="#about" data-es>Sobre Mí</a><a href="#about" data-en>About</a></li>
+        <li><a href="#results" data-es>Resultados</a><a href="#results" data-en>Results</a></li>
+        <li><a href="#programs" data-es>Programas</a><a href="#programs" data-en>Programs</a></li>
+        <li><a href="#contact" data-es>Contacto</a><a href="#contact" data-en>Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5 data-es>Contacto</h5>
+      <h5 data-en>Contact</h5>
+      <ul>
+        <li><a href="https://wa.me/50762523772" target="_blank">+507 6252-3772</a></li>
+        <li><a href="https://instagram.com/ivanfit07" target="_blank">@ivanfit07</a></li>
+        <li><a href="#contact" data-es>Ciudad de Panamá</a><a href="#contact" data-en>Panama City</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- MAP -->
+  <div class="footer-map" id="ubicacion">
+    <div class="footer-map-label">
+      <svg class="map-pin-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <div>
+        <div class="footer-map-title" data-es>Dónde Entrenamos</div>
+        <div class="footer-map-title" data-en>Where We Train</div>
+        <div class="footer-map-sub">Bio Ritmo · Multiplaza Panamá</div>
+      </div>
+      <a href="https://maps.google.com/?q=Bio+Ritmo+Multiplaza+Panama" target="_blank" class="footer-map-btn" data-es>Abrir en Maps</a>
+      <a href="https://maps.google.com/?q=Bio+Ritmo+Multiplaza+Panama" target="_blank" class="footer-map-btn" data-en>Open in Maps</a>
+    </div>
+    <div class="footer-map-frame">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.4!2d-79.51182!3d8.98564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fab69a88c0ead25%3A0x3b030e9ec69d0f12!2sBio%20Ritmo%20-%20Multiplaza%20Panam%C3%A1!5e0!3m2!1ses!2spa!4v1700000000000!5m2!1ses!2spa"
+        width="100%" height="100%"
+        style="border:0; filter: invert(90%) hue-rotate(180deg) saturate(0.5) brightness(0.85);"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Bio Ritmo Multiplaza Panama">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 Iván Jimenez. <span data-es>Todos los derechos reservados.</span><span data-en>All rights reserved.</span></span>
+  </div>
+</footer>
+
+<!-- ═══════ SCRIPTS ═══════ -->
+<script>
+  // ━━━━━━━━━━━━━━━━ BREAKABLE CARDS ━━━━━━━━━━━━━━━━
+  (function() {
+    const PHYSICS = {
+      MAX_RANGE: 45,
+      DAMAGE_INCREMENT: 0.08,
+      RECOVERY_RATE: 0.05,
+      RESPAWN_TIME_MS: 7000,
+      DEBRIS_DISAPPEAR_MS: 3000,
+      HEALING_DURATION_MS: 10000
+    };
+    const CHUNK_PATHS = [
+      "M 0 0 L 20 5 L 15 25 L 5 20 Z",
+      "M 5 0 L 25 10 L 15 30 L 0 25 Z",
+      "M 10 5 L 30 0 L 25 25 L 5 30 Z",
+      "M 0 10 L 20 0 L 30 20 L 10 30 Z"
+    ];
+    const DEBRIS_THRESHOLDS = [0.3, 0.5, 0.7, 0.9];
+
+    function initBreakableCard_UNUSED(host) {
+      const lang = () => document.body.classList.contains('lang-en') ? 'en' : 'es';
+      const title  = host.dataset.title;
+      const fig    = host.dataset.fig;
+
+      // Build DOM
+      host.style.position = 'relative';
+
+      const shadow = document.createElement('div');
+      shadow.className = 'bc-shadow';
+      shadow.innerHTML = `<div class="bc-shadow-label">Gone</div>
+        <div class="bc-respawn-bar-wrap"><div class="bc-respawn-bar"></div></div>`;
+      shadow.querySelector('.bc-respawn-bar-wrap').style.display = 'none';
+
+      const debrisLayer = document.createElement('div');
+      debrisLayer.className = 'bc-debris-layer';
+
+      const card = document.createElement('div');
+      card.className = 'bc-card idle-wiggle';
+      card.innerHTML = `
+        <div>
+          <div class="bc-card-header">
+            <div class="bc-card-title">${title}</div>
+            <div class="bc-dot"></div>
+          </div>
+          <div class="bc-stat">
+            <span data-es>${host.dataset.statEs}</span>
+            <span data-en>${host.dataset.statEn}</span>
+          </div>
+          <p class="bc-quote">
+            <span data-es>${host.dataset.quoteEs}</span>
+            <span data-en>${host.dataset.quoteEn}</span>
+          </p>
+        </div>
+        <div class="bc-footer">
+          <span>Fig. ${fig}</span>
+          <span class="bc-dmg">INTACT</span>
+        </div>
+        <svg class="bc-cracks" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="crack-1" d="M0 20 L15 25 L8 40 L20 50" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-2" d="M50 100 L55 80 L45 70 L60 55" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke" style="opacity:0"/>
+          <path class="crack-3" d="M20 0 L25 20 L40 25 L35 45 L50 50" fill="none" stroke="black" stroke-width="3" stroke-dasharray="4 2" vector-effect="non-scaling-stroke" style="opacity:0"/>
+        </svg>
+        <svg width="0" height="0" style="position:absolute"><defs><mask class="bc-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox">
+          <rect x="0" y="0" width="1" height="1" fill="white"/>
+        </mask></defs></svg>
+        <div class="bc-red-overlay" style="position:absolute;inset:0;background:red;mix-blend-mode:multiply;pointer-events:none;opacity:0;"></div>`;
+
+      host.appendChild(shadow);
+      host.appendChild(debrisLayer);
+      host.appendChild(card);
+
+      // Re-apply lang hiding on card inner elements
+      const applyLang = () => {
+        const l = lang();
+        card.querySelectorAll('[data-es]').forEach(el => el.style.display = l === 'en' ? 'none' : '');
+        card.querySelectorAll('[data-en]').forEach(el => el.style.display = l === 'es' ? 'none' : '');
+      };
+      applyLang();
+      // Re-apply on any lang button click
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.addEventListener('click', applyLang));
+
+      // State
+      let isDragging = false;
+      let posX = 0, posY = 0;
+      let crackLevel = 0;
+      let isBroken = false;
+      let shakeIntensity = 0;
+      let velX = 0, velY = 0;
+      let lastX = 0, lastY = 0, lastT = Date.now();
+      let startOffX = 0, startOffY = 0;
+      let debrisCount = 0;
+      let healInterval = null;
+      let uniqueId = Math.random().toString(36).substr(2,8);
+
+      // Setup unique mask id
+      const maskId = `bc-mask-${uniqueId}`;
+      card.querySelector('.bc-mask').id = maskId;
+
+      const dmgLabel = card.querySelector('.bc-dmg');
+      const redOverlay = card.querySelector('.bc-red-overlay');
+      const crack1 = card.querySelector('.crack-1');
+      const crack2 = card.querySelector('.crack-2');
+      const crack3 = card.querySelector('.crack-3');
+      const respawnBar = shadow.querySelector('.bc-respawn-bar');
+      const respawnBarWrap = shadow.querySelector('.bc-respawn-bar-wrap');
+
+      function setTransform(broken, fallVX, fallRotation) {
+        if (broken) {
+          const hDrift = fallVX * 5;
+          const rot = fallRotation + (fallVX > 0 ? 45 : -45);
+          card.style.transform = `translate(${hDrift}px, 120vh) rotate(${rot}deg)`;
+          debrisLayer.style.transform = card.style.transform;
+        } else {
+          const t = `translate(${posX}px, ${posY}px) rotate(${posX * 0.15}deg)`;
+          card.style.transform = t;
+          debrisLayer.style.transform = t;
+        }
+      }
+
+      function updateCracks(level) {
+        if (level < 0.1) { crack1.style.opacity = 0; crack2.style.opacity = 0; crack3.style.opacity = 0; return; }
+        crack1.style.opacity = Math.min(1, level * 2);
+        crack2.style.opacity = level >= 0.5 ? Math.min(1, (level - 0.4) * 2) : 0;
+        crack3.style.opacity = level >= 0.9 ? 1 : 0;
+      }
+
+      function spawnDebris(level) {
+        DEBRIS_THRESHOLDS.forEach((threshold, i) => {
+          if (level >= threshold && debrisCount <= i) {
+            debrisCount = i + 1;
+            const x = Math.random() * 80 + 10;
+            const y = Math.random() * 80 + 10;
+            const rot = Math.random() * 360;
+            const path = CHUNK_PATHS[Math.floor(Math.random() * CHUNK_PATHS.length)];
+
+            // Visual debris SVG
+            const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            svg.setAttribute('class','absolute');
+            svg.style.cssText = `position:absolute;width:32px;height:32px;pointer-events:none;overflow:visible;left:${x}%;top:${y}%;transform:rotate(${rot}deg);animation:debris-fall 0.8s cubic-bezier(0.55,0,1,0.45) forwards;`;
+            const p = document.createElementNS('http://www.w3.org/2000/svg','path');
+            p.setAttribute('d', path);
+            p.setAttribute('fill','white');
+            p.setAttribute('stroke','black');
+            p.setAttribute('stroke-width','2');
+            svg.appendChild(p);
+            debrisLayer.appendChild(svg);
+            setTimeout(() => svg.remove(), PHYSICS.DEBRIS_DISAPPEAR_MS);
+
+            // Hole in mask
+            const mask = card.querySelector(`#${maskId}`);
+            const g = document.createElementNS('http://www.w3.org/2000/svg','g');
+            g.setAttribute('transform', `translate(${x/100}, ${y/100}) rotate(${rot}) scale(0.003)`);
+            const hp = document.createElementNS('http://www.w3.org/2000/svg','path');
+            hp.setAttribute('d', path);
+            hp.setAttribute('fill','black');
+            g.appendChild(hp);
+            mask.appendChild(g);
+            card.style.maskImage = `url(#${maskId})`;
+            card.style.webkitMaskImage = `url(#${maskId})`;
+            card.style.maskSize = '100% 100%';
+            card.style.webkitMaskSize = '100% 100%';
+            card.style.maskRepeat = 'no-repeat';
+            card.style.webkitMaskRepeat = 'no-repeat';
+          }
+        });
+      }
+
+      function triggerBreak() {
+        if (isBroken) return;
+        isBroken = true;
+        isDragging = false;
+        card.classList.remove('idle-wiggle');
+        card.style.pointerEvents = 'none';
+        const fallVX = velX * 0.3;
+        const fallRot = Math.max(-60, Math.min(60, velX));
+        card.style.transition = 'transform 1.0s cubic-bezier(0.55,0.085,0.68,0.53), opacity 1.0s ease-out';
+        card.style.opacity = '0';
+        setTransform(true, fallVX, fallRot);
+        debrisLayer.style.transition = card.style.transition;
+
+        // Show respawn bar
+        respawnBarWrap.style.display = 'block';
+        const startTime = Date.now();
+        const respawnInt = setInterval(() => {
+          const elapsed = Date.now() - startTime;
+          const pct = Math.min(100, (elapsed / PHYSICS.RESPAWN_TIME_MS) * 100);
+          respawnBar.style.width = pct + '%';
+          if (elapsed >= PHYSICS.RESPAWN_TIME_MS) {
+            clearInterval(respawnInt);
+            respawn();
+          }
+        }, 50);
+      }
+
+      function respawn() {
+        isBroken = false; crackLevel = 0; posX = 0; posY = 0; shakeIntensity = 0;
+        velX = 0; velY = 0; debrisCount = 0;
+        debrisLayer.innerHTML = '';
+        // Reset mask
+        const mask = card.querySelector(`#${maskId}`);
+        while (mask.children.length > 1) mask.removeChild(mask.lastChild);
+        card.style.maskImage = 'none'; card.style.webkitMaskImage = 'none';
+        card.style.transition = 'none';
+        card.style.opacity = '0';
+        card.style.transform = 'translate(0,0) rotate(0deg)';
+        debrisLayer.style.transform = '';
+        respawnBarWrap.style.display = 'none';
+        respawnBar.style.width = '0%';
+        updateCracks(0);
+        dmgLabel.textContent = 'INTACT';
+        dmgLabel.classList.remove('danger');
+        redOverlay.style.opacity = '0';
+        requestAnimationFrame(() => {
+          card.style.transition = 'opacity 0.5s ease-out, transform 0.3s cubic-bezier(0.2,0.8,0.2,1)';
+          card.style.opacity = '1';
+          card.classList.add('idle-wiggle');
+          card.style.pointerEvents = '';
+        });
+      }
+
+      function startHeal() {
+        if (healInterval) return;
+        healInterval = setInterval(() => {
+          if (isDragging || isBroken) { clearInterval(healInterval); healInterval = null; return; }
+          crackLevel = Math.max(0, crackLevel - 50 / PHYSICS.HEALING_DURATION_MS);
+          updateCracks(crackLevel);
+          redOverlay.style.opacity = crackLevel > 0.2 ? crackLevel * 0.15 : 0;
+          dmgLabel.textContent = crackLevel > 0 ? `${Math.round(crackLevel * 100)}% DMG` : 'INTACT';
+          dmgLabel.classList.toggle('danger', crackLevel > 0.7);
+          if (crackLevel <= 0) { clearInterval(healInterval); healInterval = null; }
+        }, 50);
+      }
+
+      // ── Drag handlers ──
+      function onDragStart(e) {
+        if (isBroken) return;
+        card.classList.remove('idle-wiggle');
+        isDragging = true;
+        if (healInterval) { clearInterval(healInterval); healInterval = null; }
+        const cx = e.touches ? e.touches[0].clientX : e.clientX;
+        const cy = e.touches ? e.touches[0].clientY : e.clientY;
+        startOffX = cx - posX;
+        startOffY = cy - posY;
+        lastX = cx; lastY = cy; lastT = Date.now();
+        shakeIntensity = 0;
+        card.style.transition = 'none';
+        e.preventDefault();
+      }
+
+      function onDragMove(cx, cy) {
+        if (!isDragging || isBroken) return;
+        const now = Date.now();
+        const dt = Math.max(1, now - lastT);
+        const dx = cx - lastX, dy = cy - lastY;
+        velX = dx / dt * 100;
+        velY = dy / dt * 100;
+
+        const newX = cx - startOffX;
+        const newY = cy - startOffY;
+        posX = Math.max(-PHYSICS.MAX_RANGE, Math.min(PHYSICS.MAX_RANGE, newX));
+        posY = Math.max(-PHYSICS.MAX_RANGE, Math.min(PHYSICS.MAX_RANGE, newY));
+        setTransform(false);
+
+        const pushedR = posX >= PHYSICS.MAX_RANGE && velX > 0;
+        const pushedL = posX <= -PHYSICS.MAX_RANGE && velX < 0;
+        const pushedD = posY >= PHYSICS.MAX_RANGE && velY > 0;
+        const pushedU = posY <= -PHYSICS.MAX_RANGE && velY < 0;
+        const hImpact = (pushedR || pushedL) && Math.abs(velX) > 50;
+        const vImpact = (pushedD || pushedU) && Math.abs(velY) > 50;
+
+        if (hImpact)      shakeIntensity += PHYSICS.DAMAGE_INCREMENT * 1.5;
+        else if (vImpact) shakeIntensity += PHYSICS.DAMAGE_INCREMENT * 0.5;
+        else              shakeIntensity = Math.max(0, shakeIntensity - PHYSICS.RECOVERY_RATE);
+
+        crackLevel = Math.min(1, crackLevel + shakeIntensity * 0.025);
+        updateCracks(crackLevel);
+        redOverlay.style.opacity = crackLevel > 0.2 ? crackLevel * 0.15 : 0;
+        dmgLabel.textContent = crackLevel > 0 ? `${Math.round(crackLevel * 100)}% DMG` : 'INTACT';
+        dmgLabel.classList.toggle('danger', crackLevel > 0.7);
+        spawnDebris(crackLevel);
+        if (crackLevel >= 1) { setTimeout(() => triggerBreak(), 0); }
+
+        lastX = cx; lastY = cy; lastT = now;
+      }
+
+      function onDragEnd() {
+        if (!isDragging) return;
+        isDragging = false;
+        posX = 0; posY = 0; shakeIntensity = 0;
+        card.style.transition = 'transform 0.3s cubic-bezier(0.2,0.8,0.2,1)';
+        setTransform(false);
+        setTimeout(() => { if (!isBroken) card.classList.add('idle-wiggle'); }, 400);
+        startHeal();
+      }
+
+      card.addEventListener('mousedown', onDragStart);
+      card.addEventListener('touchstart', onDragStart, { passive: false });
+
+      window.addEventListener('mousemove', e => onDragMove(e.clientX, e.clientY));
+      window.addEventListener('mouseup', onDragEnd);
+      window.addEventListener('touchmove', e => { if (isDragging) { e.preventDefault(); onDragMove(e.touches[0].clientX, e.touches[0].clientY); } }, { passive: false });
+      window.addEventListener('touchend', onDragEnd);
+    }
+
+    document.querySelectorAll('.bc-testi-host').forEach(host => {
+      const card        = host.querySelector('.bc-card-testi');
+      const debrisLayer = host.querySelector('.bc-debris-layer');
+      const shadow      = host.querySelector('.bc-shadow');
+      const respawnBarWrap = host.querySelector('.bc-respawn-bar-wrap');
+      const respawnBar  = host.querySelector('.bc-respawn-bar');
+      const crack1      = card.querySelector('.crack-1');
+      const crack2      = card.querySelector('.crack-2');
+      const crack3      = card.querySelector('.crack-3');
+      const redOverlay  = card.querySelector('.bc-red-overlay');
+      const dmgBadge    = card.querySelector('.bc-dmg-badge');
+      const mask        = card.querySelector('.bc-mask');
+      const uid         = Math.random().toString(36).substr(2,8);
+      mask.id           = 'bcm-' + uid;
+
+      let isDragging=false, posX=0, posY=0, crackLevel=0, isBroken=false;
+      let shakeIntensity=0, velX=0, velY=0, lastX=0, lastY=0, lastT=Date.now();
+      let startOffX=0, startOffY=0, debrisCount=0, healInterval=null;
+
+      function setT(broken, fallVX, fallRot) {
+        const t = broken
+          ? `translate(${(fallVX||0)*5}px, 120vh) rotate(${(fallRot||0)+(( fallVX||0)>0?45:-45)}deg)`
+          : `translate(${posX}px,${posY}px) rotate(${posX*0.15}deg)`;
+        card.style.transform = t;
+        debrisLayer.style.transform = t;
+      }
+
+      function updateCracks(l) {
+        crack1.style.opacity = l>=0.1 ? Math.min(1,l*2) : 0;
+        crack2.style.opacity = l>=0.5 ? Math.min(1,(l-0.4)*2) : 0;
+        crack3.style.opacity = l>=0.9 ? 1 : 0;
+      }
+
+      function spawnDebris(l) {
+        DEBRIS_THRESHOLDS.forEach((thr,i) => {
+          if (l>=thr && debrisCount<=i) {
+            debrisCount = i+1;
+            const x=Math.random()*80+10, y=Math.random()*80+10, rot=Math.random()*360;
+            const path=CHUNK_PATHS[Math.floor(Math.random()*CHUNK_PATHS.length)];
+            const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+            svg.style.cssText=`position:absolute;width:28px;height:28px;pointer-events:none;overflow:visible;left:${x}%;top:${y}%;transform:rotate(${rot}deg);animation:debris-fall 0.8s cubic-bezier(0.55,0,1,0.45) forwards;`;
+            const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+            p.setAttribute('d',path); p.setAttribute('fill','#1a1a2e'); p.setAttribute('stroke','var(--accent)'); p.setAttribute('stroke-width','1.5');
+            svg.appendChild(p); debrisLayer.appendChild(svg);
+            setTimeout(()=>svg.remove(), PHYSICS.DEBRIS_DISAPPEAR_MS);
+            const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+            g.setAttribute('transform',`translate(${x/100},${y/100}) rotate(${rot}) scale(0.003)`);
+            const hp=document.createElementNS('http://www.w3.org/2000/svg','path');
+            hp.setAttribute('d',path); hp.setAttribute('fill','black');
+            g.appendChild(hp); mask.appendChild(g);
+            card.style.maskImage=`url(#bcm-${uid})`; card.style.webkitMaskImage=`url(#bcm-${uid})`;
+            card.style.maskSize='100% 100%'; card.style.webkitMaskSize='100% 100%';
+            card.style.maskRepeat='no-repeat'; card.style.webkitMaskRepeat='no-repeat';
+          }
+        });
+      }
+
+      function triggerBreak() {
+        if(isBroken) return; isBroken=true; isDragging=false;
+        card.classList.remove('idle-wiggle'); card.style.pointerEvents='none';
+        card.style.transition='transform 1.0s cubic-bezier(0.55,0.085,0.68,0.53), opacity 1.0s ease-out';
+        card.style.opacity='0'; setT(true,velX*0.3,Math.max(-60,Math.min(60,velX)));
+        respawnBarWrap.style.display='block';
+        const t0=Date.now();
+        const ri=setInterval(()=>{
+          const e=Date.now()-t0; respawnBar.style.width=Math.min(100,(e/PHYSICS.RESPAWN_TIME_MS)*100)+'%';
+          if(e>=PHYSICS.RESPAWN_TIME_MS){ clearInterval(ri); respawn(); }
+        },50);
+      }
+
+      function respawn() {
+        isBroken=false; crackLevel=0; posX=0; posY=0; shakeIntensity=0; velX=0; velY=0; debrisCount=0;
+        debrisLayer.innerHTML='';
+        while(mask.children.length>1) mask.removeChild(mask.lastChild);
+        card.style.maskImage='none'; card.style.webkitMaskImage='none';
+        card.style.transition='none'; card.style.opacity='0';
+        card.style.transform='translate(0,0)'; debrisLayer.style.transform='';
+        respawnBarWrap.style.display='none'; respawnBar.style.width='0%';
+        updateCracks(0); dmgBadge.textContent='INTACT'; redOverlay.style.opacity='0';
+        requestAnimationFrame(()=>{
+          card.style.transition='opacity 0.5s ease-out, transform 0.3s cubic-bezier(0.2,0.8,0.2,1)';
+          card.style.opacity='1'; card.classList.add('idle-wiggle'); card.style.pointerEvents='';
+        });
+      }
+
+      function startHeal() {
+        if(healInterval) return;
+        healInterval=setInterval(()=>{
+          if(isDragging||isBroken){clearInterval(healInterval);healInterval=null;return;}
+          crackLevel=Math.max(0,crackLevel-50/PHYSICS.HEALING_DURATION_MS);
+          updateCracks(crackLevel); redOverlay.style.opacity=crackLevel>0.2?crackLevel*0.15:0;
+          dmgBadge.textContent=crackLevel>0?`${Math.round(crackLevel*100)}% DMG`:'INTACT';
+          if(crackLevel<=0){clearInterval(healInterval);healInterval=null;}
+        },50);
+      }
+
+      function onStart(e) {
+        if(isBroken) return;
+        card.classList.remove('idle-wiggle'); isDragging=true;
+        if(healInterval){clearInterval(healInterval);healInterval=null;}
+        const cx=e.touches?e.touches[0].clientX:e.clientX;
+        const cy=e.touches?e.touches[0].clientY:e.clientY;
+        startOffX=cx-posX; startOffY=cy-posY; lastX=cx; lastY=cy; lastT=Date.now(); shakeIntensity=0;
+        card.style.transition='none'; e.preventDefault();
+      }
+
+      function onMove(cx,cy) {
+        if(!isDragging||isBroken) return;
+        const now=Date.now(), dt=Math.max(1,now-lastT);
+        velX=(cx-lastX)/dt*100; velY=(cy-lastY)/dt*100;
+        posX=Math.max(-PHYSICS.MAX_RANGE,Math.min(PHYSICS.MAX_RANGE,cx-startOffX));
+        posY=Math.max(-PHYSICS.MAX_RANGE,Math.min(PHYSICS.MAX_RANGE,cy-startOffY));
+        setT(false);
+        const pR=posX>=PHYSICS.MAX_RANGE&&velX>0, pL=posX<=-PHYSICS.MAX_RANGE&&velX<0;
+        const pD=posY>=PHYSICS.MAX_RANGE&&velY>0, pU=posY<=-PHYSICS.MAX_RANGE&&velY<0;
+        if((pR||pL)&&Math.abs(velX)>50) shakeIntensity+=PHYSICS.DAMAGE_INCREMENT*1.5;
+        else if((pD||pU)&&Math.abs(velY)>50) shakeIntensity+=PHYSICS.DAMAGE_INCREMENT*0.5;
+        else shakeIntensity=Math.max(0,shakeIntensity-PHYSICS.RECOVERY_RATE);
+        crackLevel=Math.min(1,crackLevel+shakeIntensity*0.025);
+        updateCracks(crackLevel); redOverlay.style.opacity=crackLevel>0.2?crackLevel*0.15:0;
+        dmgBadge.textContent=crackLevel>0?`${Math.round(crackLevel*100)}% DMG`:'INTACT';
+        spawnDebris(crackLevel);
+        if(crackLevel>=1) setTimeout(()=>triggerBreak(),0);
+        lastX=cx; lastY=cy; lastT=now;
+      }
+
+      function onEnd() {
+        if(!isDragging) return; isDragging=false; posX=0; posY=0; shakeIntensity=0;
+        card.style.transition='transform 0.3s cubic-bezier(0.2,0.8,0.2,1)'; setT(false);
+        setTimeout(()=>{ if(!isBroken) card.classList.add('idle-wiggle'); },400);
+        startHeal();
+      }
+
+      card.addEventListener('mousedown',onStart);
+      card.addEventListener('touchstart',onStart,{passive:false});
+      window.addEventListener('mousemove',e=>onMove(e.clientX,e.clientY));
+      window.addEventListener('mouseup',onEnd);
+      window.addEventListener('touchmove',e=>{if(isDragging){e.preventDefault();onMove(e.touches[0].clientX,e.touches[0].clientY);}},{passive:false});
+      window.addEventListener('touchend',onEnd);
+    });
+  })();
+
+  // ━━━━━━━━━━━━━━━━ SHIMMER INJECT ━━━━━━━━━━━━━━━━
+  (function() {
+    const shimmerHTML = `
+      <div class="shimmer-track" style="position:absolute;inset:0;container-type:size;z-index:-2;overflow:visible;pointer-events:none;">
+        <div class="shimmer-spin" style="position:absolute;inset:-100%;width:auto;animation:spin-around calc(var(--speed,3s)*2) infinite linear;background:conic-gradient(from calc(270deg - (var(--spread,90deg)*0.5)),transparent 0,var(--shimmer-color,rgba(255,255,255,0.7)) var(--spread,90deg),transparent var(--spread,90deg));"></div>
+      </div>
+      <div class="shimmer-highlight" style="position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 -8px 10px rgba(255,255,255,0.12);transition:box-shadow 0.3s;z-index:1;pointer-events:none;"></div>
+      <div class="shimmer-bg" style="position:absolute;z-index:-1;background:var(--bg);border-radius:inherit;inset:var(--cut,3px);pointer-events:none;"></div>`;
+    document.querySelectorAll('.btn-yellow, .btn-yellow-real, .btn-outline, .nav-wa-btn').forEach(btn => {
+      btn.insertAdjacentHTML('afterbegin', shimmerHTML);
+    });
+  })();
+
+  // ─── Language Toggle ───
+  function setLang(lang) {
+    document.body.className = 'lang-' + lang;
+    ['m-btn-es','m-btn-en','nb-btn-es','nb-btn-en'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('active', id.includes(lang));
+    });
+    // Update placeholder text
+    const goalInput = document.getElementById('f-goal');
+    if (goalInput) {
+      goalInput.placeholder = lang === 'es'
+        ? 'Ej: Perder peso, ganar músculo, mejorar rendimiento...'
+        : 'E.g.: Lose weight, gain muscle, improve performance...';
+    }
+    // Restart ticker animation so it recalculates visible width
+    const track = document.querySelector('.ticker-track');
+    if (track) {
+      track.style.animation = 'none';
+      track.offsetWidth; // force reflow
+      track.style.animation = '';
+    }
+  }
+
+  // ─── Mobile Nav ───
+  function toggleMobile() {
+    const nav = document.getElementById('mobile-nav');
+    const ham = document.getElementById('hamburger');
+    nav.classList.toggle('open');
+    ham.classList.toggle('open');
+  }
+
+  // ─── Navbar scroll ───
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // ─── Scroll Reveal ───
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealEls.forEach(el => observer.observe(el));
+
+  // ─── WA Form ───
+  function sendViaWA() {
+    const name  = document.getElementById('f-name').value.trim();
+    const phone = document.getElementById('f-phone').value.trim();
+    const goal  = document.getElementById('f-goal').value.trim();
+    const lang  = document.body.className.includes('lang-en') ? 'en' : 'es';
+
+    let msg = lang === 'es'
+      ? `Hola Iván, me llamo ${name || '[Nombre]'} y me gustaría una asesoría.`
+      : `Hi Iván, my name is ${name || '[Name]'} and I'd like a consultation.`;
+    if (phone) msg += `\nTeléfono: ${phone}`;
+    if (goal)  msg += `\nObjetivo: ${goal}`;
+
+    window.open('https://wa.me/50762523772?text=' + encodeURIComponent(msg), '_blank');
+  }
+</script>
+<script>
+  var v = document.querySelector('.hero-video');
+  if (v) {
+    v.muted = true;
+    v.play().catch(function(){});
+    document.addEventListener('touchstart', function() {
+      v.play().catch(function(){});
+    }, { once: true });
+  }
+  var v2 = document.querySelector('.cta-video');
+  if (v2) {
+    v2.muted = true;
+    v2.play().catch(function(){});
+    document.addEventListener('touchstart', function() {
+      v2.play().catch(function(){});
+    }, { once: true });
+  }
+</script>
+</body>
+</html>
